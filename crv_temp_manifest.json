@@ -1,0 +1,98 @@
+[
+  {
+    "id": "VFB-CRV-P01",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 1: Roar Beneath Depth -8,500m",
+    "contentWarning": "",
+    "wordCount": 1094,
+    "sha256": "306e883f2d05d9b65030436e96e145ad0d77a59a36fc9f8271890fdfa97e4915",
+    "path": "data/lore/corvus/VFB-CRV-P01.js"
+  },
+  {
+    "id": "VFB-CRV-P02",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 2: Ashes of the Iron Bastion",
+    "contentWarning": "",
+    "wordCount": 965,
+    "sha256": "4797c9dd8c0c55d0d3f79f633f4f8ae1182777a1d2fc7e32cf8d0cec1ded4239",
+    "path": "data/lore/corvus/VFB-CRV-P02.js"
+  },
+  {
+    "id": "VFB-CRV-P03",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 3: The Obsidian Throne & Unease",
+    "contentWarning": "",
+    "wordCount": 1670,
+    "sha256": "5718e75daafdf50f26a6bef3683870c02365811c04c58a675183c0fe2b80fb38",
+    "path": "data/lore/corvus/VFB-CRV-P03.js"
+  },
+  {
+    "id": "VFB-CRV-P04",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 4: The Iron Hungers",
+    "contentWarning": "",
+    "wordCount": 1827,
+    "sha256": "808cdb9b44f2d81e28bfacd90a2a3400c43355deac11d548567b7b7318b36b1b",
+    "path": "data/lore/corvus/VFB-CRV-P04.js"
+  },
+  {
+    "id": "VFB-CRV-P05",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 5: Verdict in the Dark",
+    "contentWarning": "",
+    "wordCount": 2272,
+    "sha256": "080c82e5c376a2499f2a2cfd90c61262335f376b04d6a7b219f012f95737c2b2",
+    "path": "data/lore/corvus/VFB-CRV-P05.js"
+  },
+  {
+    "id": "VFB-CRV-P06",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 6: Truth Beyond the Three-Thousand-Degree Crucible",
+    "contentWarning": "",
+    "wordCount": 3008,
+    "sha256": "873f15f0a8fad02323cd7d5ff291246ae77bb92603a05fc24b92f4272a5c587c",
+    "path": "data/lore/corvus/VFB-CRV-P06.js"
+  },
+  {
+    "id": "VFB-CRV-P07",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 7: Chains Upon the Iron",
+    "contentWarning": "",
+    "wordCount": 1786,
+    "sha256": "0fc01ee2739254c74bef2a936e3ac00a9c8a4d624d0eddf3d4661b82f7b8bd2a",
+    "path": "data/lore/corvus/VFB-CRV-P07.js"
+  },
+  {
+    "id": "VFB-CRV-P08",
+    "season": "SPIN-OFF: CORVUS",
+    "seasonKey": "corvus",
+    "arcNum": 1,
+    "arc": "SPIN-OFF 1 // CORVUS — THE IRON PENANCE",
+    "label": "Part 8: The Flesh Is Their Fortress",
+    "contentWarning": "",
+    "wordCount": 808,
+    "sha256": "ede63fbfb2dc0eb4ab2d22d04ac3776e00985640b4b785ed201cf5fe8b7d90de",
+    "path": "data/lore/corvus/VFB-CRV-P08.js"
+  }
+]

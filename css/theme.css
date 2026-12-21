@@ -1,0 +1,90 @@
+/* ==========================================================================
+   WEB-CP001 // ROOT VARIABLES, SECTOR THEMES, RESET & CRT OVERLAY
+   ========================================================================== */
+:root {
+  --bg-deep: #07080a;
+  --bg-panel: rgba(13, 16, 20, 0.88);
+  --bg-panel-solid: #0d1014;
+  --border-dim: rgba(255, 176, 0, 0.25);
+  --accent: #ffb000;
+  --accent-glow: rgba(255, 176, 0, 0.45);
+  --accent-soft: rgba(255, 176, 0, 0.12);
+  --accent-secondary: #c98a2c;
+  --text-main: #e6dcc8;
+  --text-dim: #8c8577;
+  --danger: #ff3b30;
+  --ok: #38e54d;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace;
+  --font-prose: Georgia, 'Times New Roman', serif;
+  --reader-size: 17px;
+}
+
+body[data-sector="hub"] {
+  --accent: #ffb000;
+  --accent-glow: rgba(255, 176, 0, 0.45);
+  --accent-soft: rgba(255, 176, 0, 0.12);
+  --border-dim: rgba(255, 176, 0, 0.28);
+  --accent-secondary: #d49b35;
+}
+
+body[data-sector="bastion"] {
+  --accent: #ff3b30;
+  --accent-glow: rgba(255, 59, 48, 0.48);
+  --accent-soft: rgba(255, 59, 48, 0.13);
+  --border-dim: rgba(212, 163, 89, 0.32);
+  --accent-secondary: #d4a359;
+}
+
+body[data-sector="aida"] {
+  --accent: #00e5ff;
+  --accent-glow: rgba(0, 229, 255, 0.45);
+  --accent-soft: rgba(0, 229, 255, 0.11);
+  --border-dim: rgba(0, 229, 255, 0.28);
+  --accent-secondary: #5eb8ff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100%;
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#cogitator-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.crt-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.22) 0px,
+      rgba(0, 0, 0, 0.22) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    radial-gradient(circle at center, transparent 58%, rgba(0, 0, 0, 0.55) 100%);
+}
+
+body.fx-enabled .crt-overlay {
+  opacity: 1;
+}

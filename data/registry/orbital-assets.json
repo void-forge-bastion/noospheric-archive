@@ -1,0 +1,33 @@
+{
+  "checkpoint": "CP005-BC",
+  "status": "PROCEDURAL_VIEWER_IMPLEMENTED",
+  "assets": [
+    {
+      "id": "void-forge-bastion",
+      "name": "Void-Forge Bastion",
+      "designation": "320 km Orbital Forge (subject to manuscript confirmation)",
+      "commander": "Arch-Magos Tiberius Murus",
+      "affiliation": "Legio Murus",
+      "model3d": "js/bastion-3d.js",
+      "geometryStatus": "Artistic interpretation; dimensions/architecture not a canonical blueprint",
+      "locations": [
+        {
+          "system": "CD-942",
+          "body": "veridian-prime",
+          "eras": [
+            "015.M42",
+            "cycle-75"
+          ]
+        },
+        {
+          "system": "CD-941",
+          "body": "otar",
+          "eras": [
+            "cycle-88",
+            "cycle-89"
+          ]
+        }
+      ]
+    }
+  ]
+}

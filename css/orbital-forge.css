@@ -1,0 +1,34 @@
+.vfb-orbital{--vfb-ink:#d4c5b4;--vfb-gold:#dcaa6d;--vfb-line:#65462f;--vfb-bg:#101114;color:var(--vfb-ink);font-family:ui-monospace,monospace;text-align:left;min-width:0;line-height:1.55}
+.vfb-orbital *{box-sizing:border-box}.vfb-orbital [hidden]{display:none!important}.vfb-orbit-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid var(--vfb-line);padding:12px 0;margin-bottom:14px}.vfb-orbital h2{font-size:clamp(20px,3vw,30px);margin:3px 0;color:#eee1cc;letter-spacing:.06em}.vfb-orbital h3{font-size:18px;color:#f1d6a5;margin:6px 0}.vfb-kicker{color:#d9a66d;font-size:11px;letter-spacing:.11em}.vfb-orbit-main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(240px,1fr);gap:14px}.vfb-orbit-stage,.vfb3-stage{position:relative;overflow:hidden;background:#090b12;border:1px solid var(--vfb-line)}.vfb-orbit-canvas{width:100%;height:clamp(300px,47vw,550px);display:block;cursor:crosshair}.vfb-scene-tag,.vfb3-status{position:absolute;bottom:8px;left:10px;color:#cda372;font-size:10px;pointer-events:none;max-width:calc(100% - 20px);background:#0a0b0eb3;padding:3px 5px}.vfb-orbit-data{padding:16px;border:1px solid var(--vfb-line);background:#161313}.vfb-orbit-data p{font-size:13px}.vfb-orbit-data dt{font-size:10px;color:#d6a56b;letter-spacing:.08em}.vfb-orbit-data dd{margin:2px 0 10px;font-size:13px;color:#e1d4c2}.vfb-orbital button{font:inherit;font-size:11px;letter-spacing:.035em;border:1px solid #956d45;color:#e6b77f;background:#171719;padding:9px 12px;cursor:pointer;min-height:36px;transition:background .2s,color .2s}.vfb-orbital button:hover,.vfb-orbital button:focus-visible{background:#7e4c2c;color:white}.vfb-orbital button:disabled{opacity:.5;cursor:default}.vfb-orbital .vfb-primary{background:#674028;border-color:#d8a164;color:#ffe9ba;width:100%;font-weight:bold}.vfb-links,.vfb-orbit-controls,.vfb3-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}.vfb-orbit-controls label{display:flex;align-items:center;gap:8px;font-size:11px;color:#e4bd87}.vfb-orbit-controls input{accent-color:#d59c62;width:120px}.vfb-note{font-size:11px;color:#b5a89d;margin:12px 0}.vfb3-panel{margin-top:24px;background:#100d0f;padding:12px;border:1px solid var(--vfb-line)}.vfb3-panel:fullscreen{overflow:auto;background:#100d0f}.vfb3-stage{background:radial-gradient(ellipse at 62% 55%,#69271939 0%,transparent 58%),radial-gradient(circle at 33% 30%,#b34a26 0%,#54241c 18%,#160d14 32%,transparent 33%),radial-gradient(ellipse at 35% 65%,#371409,#080a0f 60%)}.vfb3-stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#d1b899 1px,transparent 1px),radial-gradient(#d1b89955 1px,transparent 1px);background-size:107px 91px,43px 59px;background-position:13px 31px,19px 6px;pointer-events:none;opacity:.35}.vfb3-stage canvas{position:relative;display:block;width:100%;height:clamp(350px,65vw,680px);touch-action:none;cursor:grab}.vfb3-stage canvas:active{cursor:grabbing}.vfb3-fallback{position:relative;padding:15px;text-align:center}.vfb3-fallback svg{width:100%;max-height:420px}.vfb3-fallback p{font-size:12px}.vfb-orbital canvas:focus-visible{outline:2px solid #edc18e;outline-offset:-3px}@media(max-width:700px){.vfb-orbit-main{grid-template-columns:1fr}.vfb-orbit-canvas{height:340px}.vfb3-stage canvas{height:390px}.vfb-orbit-data{padding:12px}.vfb3-panel{padding:7px}.vfb-orbital button{min-height:44px}}
+
+/* CP006: planet-facing inspection environment and clearer performance telemetry. */
+.vfb-geothermal .vfb3-stage{background:radial-gradient(ellipse at 50% 110%,#ed8d32 0%,#9a4024 19%,#36151b 36%,transparent 38%),radial-gradient(ellipse at 50% 72%,#501c15 0%,#090b12 65%)}
+.vfb3-status{font-variant-numeric:tabular-nums;line-height:1.45}
+.vfb3-controls button[aria-pressed="true"],.vfb-orbit-controls button[aria-pressed="true"]{background:#42301f;border-color:#f0a855;color:#ffe0a3}
+.vfb3-panel:fullscreen .vfb3-stage canvas{height:clamp(320px,70vh,950px)}
+
+/* CP007 Planet survey / live logistics */
+.vfb-survey-panel{margin-top:1.5rem;border:1px solid #406b61;padding:clamp(10px,2vw,20px);background:#0b1115;color:#d2dbd5}
+.vfb-survey-panel[hidden]{display:none!important}
+.vfb-survey-stage{position:relative;border:1px solid #42675e;background:#090d13;margin:12px 0}
+.vfb-survey-stage canvas{width:100%;height:clamp(280px,65vw,540px);display:block;touch-action:none;cursor:grab}
+.vfb-survey-info{padding:12px;background:#101c20;border-left:2px solid #78e2c3;margin:12px 0}
+.vfb-survey-info h3{color:#78e2c3;font-size:1rem;margin:0 0 8px}
+.vfb-survey-info p{line-height:1.55;margin:0}
+.vfb-survey-sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:8px}
+.vfb-survey-sites button[aria-pressed=true]{border-color:#78e2c3;color:#c8ffeb;background:#15322c}
+.vfb-traffic-status{color:#a9d5c4;font-size:11px;letter-spacing:.04em;margin:10px 0;padding:8px;border:1px solid #324d45}
+.vfb-geothermal .vfb3-stage{background:radial-gradient(ellipse at 50% 110%,#54564e 0%,#333934 20%,#171e24 37%,transparent 40%),radial-gradient(ellipse at 50% 72%,#18232c 0%,#090b12 65%)}
+
+/* CP008 — render diagnostics, orbital watch */
+.vfb-benchmark-status{font-size:11px;color:#a8d9d3;line-height:1.5;border-left:2px solid #577d77;margin-top:12px;padding:8px;background:#0c171b;font-variant-numeric:tabular-nums}
+.vfb-geothermal .vfb3-stage{background:radial-gradient(ellipse at 50% 95%,#242a30 0%,#0b1019 45%,#05070c 100%)}
+.vfb3-stage canvas{height:clamp(390px,68vw,735px)}
+@media(max-width:700px){.vfb3-stage canvas{height:clamp(410px,115vw,600px)}}
+.vfb3-controls button[data-vfb3="cinema"][aria-pressed="true"]{color:#b2f2ff;border-color:#76bfd0;background:#17323c}
+/* CP009 — perspective planetary landmarks */
+.vfb-planet-markers{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.vfb-orbital .vfb-planet-marker{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;white-space:nowrap;max-width:90%;font-size:9px;letter-spacing:.03em;padding:5px 7px;background:#0b171cbe;color:#b3e7cb;border:1px solid #639d88;border-radius:2px}
+.vfb-orbital .vfb-planet-marker[hidden]{display:none!important}
+.vfb-orbital .vfb-planet-marker.selected{color:#ffdf9e;border-color:#c89451;background:#352a1ddd}
+.vfb-planet-hud{position:absolute;bottom:0;left:0;right:0;background:#071117ca;color:#a5d7ca;font-size:10px;padding:8px;pointer-events:none;font-variant-numeric:tabular-nums}

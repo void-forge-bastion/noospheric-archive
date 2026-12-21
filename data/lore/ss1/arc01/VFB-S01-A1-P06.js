@@ -1,0 +1,15 @@
+/* AUTO-GENERATED CANON MODULE // VFB-S01-A1-P06 // DO NOT EDIT MANUALLY */
+window.ARCHIVE_LOAD_CHAPTER("VFB-S01-A1-P06", {
+  "id": "VFB-S01-A1-P06",
+  "season": "SEASON 1",
+  "seasonKey": "ss1",
+  "arcNum": 1,
+  "arc": "SS1 // ARC 1: THE AWAKENING & THE FORBIDDEN SALVAGE",
+  "label": "Part 6: INTERCEPTED TRANSMISSION: Martian Prefecture Magist...",
+  "meta": "ID: VFB-S01-A1-P06 // SOURCE: SS1 VOID-FORGE BASTION (CANON)",
+  "title": "[SECRET / INTEL-LOG] 01001101 01000001 01110010 01110011 // INTERCEPTED TRANSMISSION: Martian Prefecture Magisterium assesses Legio Murus!",
+  "contentWarning": "",
+  "wordCount": 296,
+  "sha256": "a525086f9a717ae4b9baf8b6c2d46d910d128cb8c46bdb2253ead2cde0a0d21f",
+  "html": "<div class=\"prose-quote\">+++ PREFECTURE MAGISTERIUM // EYES OF MARS +++</div>\n<p>CLASSIFICATION: RESTRICTED OMNISSIAN ARCHIVE [SIGMA-LEVEL ]</p>\n<p>SOURCE: Sub-Sector IX Listening Post (Void-Array Omnia-7)</p>\n<p>INTERCEPT TARGET: Astropathic Broadcast from Explorator Fleet Ferrum Vow</p>\n<p>SUBJECT: Legio Murus Open Edict of Requisition (Warbringer Pilot Shortage)</p>\n<p>&quot;To question the Machine is heresy; to watch those who touch it is sacred duty.&quot;</p>\n<p>INTERCEPTED PACKET ANALYSIS:</p>\n<p>Orbital listening arrays have captured an unencrypted sector-wide broadcast originating from the expeditionary detachment known as Legio Murus. The public missive certifies that the salvaged Warbringer Nemesis (Aeterna Murus) has completed mechanical purification and lower-chassis reconstruction. However, the command throne remains vacant due to an alleged &quot;neural conduction deficit&quot; following the elimination of the traitor crew. Legio Murus has officially invited candidate Princeps across neighboring Forge Worlds to submit to neural screening.</p>\n<p>PREFECTURE TACTICAL ASSESSMENT:</p>\n<p>Regarding the Warbringer (Aeterna Murus): Scrapcode telemetry confirms the heavy siege chassis is neutralized and purged. Yet, this sudden plea of personnel bankruptcy is viewed with extreme suspicion. Analytic Logis believe this is a calculated bureaucratic impasse: Legio Murus is deliberately manufacturing a manning crisis to delay transferring this godengine to the central reserves of Mars!</p>\n<p>Regarding the Warlord (Deus Mechanicus): The weapon telemetry packet from the Belicosa</p>\n<p>Volcano Cannon—voluntarily surrendered by Legio Murus—has been routed to the High Forge Arch-Magos on Mars. The tech-scholars are thoroughly consumed by decoding the pristine Heresy-era reactor harmonic data, effectively stalling all punitive reclamation decrees against the detachment.</p>\n<p>INQUISITORIAL DIRECTIVE:</p>\n<p>Maintain covert interception of all candidate credentials arriving in Sub-Sector IX. Infiltrate the screening trials with trusted Martian Tech-Acolytes. Direct kinetic interdiction is strictly forbidden while Deus Mechanicus keeps its fire-control systems active!</p>\n<p>01001101 01000001 01010010 01010011</p>\n<p>(Mars Watches. The Omnissiah Remembers.)</p>"
+});

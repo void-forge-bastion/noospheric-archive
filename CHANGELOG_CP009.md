@@ -1,0 +1,16 @@
+# CP009 — VERIDIAN PRIME // LOW ORBIT SURVEY
+Base: CP008 integrated archive. Rollback: CP008. Existing 117 chapters, gallery references, AIDA, atlas, Bastion/fleet geometry and benchmark preserved byte-for-byte (data/assets and CP008 engines identical).
+ 
+## New survey
+- Tap Veridian Prime on the orbital map, or use SURVEY VERIDIAN PRIME. Select a landmark for a smooth perspective approach; tap an unmarked surface for free approach. Drag/pinch/wheel/keyboard; rotation and clouds toggle independently. Low-orbit camera loosely follows planetary rotation, retaining relative surface movement. Zoom out/reset for whole globe.
+- Two polar continent-size food storage zones, each about 9.6 million km² on an illustrative Earth-sized reference sphere (16-degree cap). Not the outline of China. Rows of simulated storage silos, industrial transport grids, differentiated palettes. Capital: dense emissive city grid, modeled inner skyline and tallest tiered Obsidian Spire. Sector 04 geothermal complex, Iron Bastion (ruin in Cycle 75; schematic intact earlier), provisional Void Vent 02 marker. No invented capacity or canon coordinates.
+- One fullscreen triangle for the survey. Pixel shader computes perspective ray/sphere intersections, rotating terrain, drifting cloud shell, atmospheric limb and analytic 3D box intersections for monuments. Surface buildings/storage farther from landmarks are procedural shading, not individual 3D objects. Dynamic pixel resolution (65–100%); no added CP008 Bastion/ship triangles. Shader workload is not equivalent to triangle count; real phone FPS needs measurement.
+- Historical lore: SS1 A2 P01–P04 confirms Void-Vent/Geothermal Spire Sector 04; MRS P12 describes the orbital energy link; SS2 P27 names Iron Bastion as primary Delta-Seven stronghold, P31 describes smoking crater at Cycle 75. SS2 P23/P28 and user-supplied SS3 Part IV confirm Obsidian Spire and capital tribunal, polar grain reserve openings and 42 billion inhabitants. Void Vent 02 was not found in the 117 available chapters; marker is provisional. Polar area and visual scale were authorized by creator via user. Layout, sizes, coordinates, colors, geometry and reference radius are visualization choices. No landable surface or vessel-follow camera in this checkpoint.
+ 
+## Deploy
+Extract overlay into existing CP008 repository root. Commit index.html, css/orbital-forge.css, js/planet-explorer.js, js/veridian-survey.js, js/orbital-engine.js. Preserve remote gallery assets. Tests/changelog optional in deployment. GitHub Pages not pushed here. Standalone HTML preview needs no network.
+ 
+## Validation
+- PASS JS syntax, prior 7 atlas/orbit/logistics/fleet/render-loop/fallback suites, new CP009 mocked control/lifecycle suite, 8 real EGL/GLES2 render scenes (global, both polar regions, city, Sector 04, Iron Bastion before/after, rotated city).
+- CP008 maximum still 1,266,492–1,363,416 submitted triangles; mock sample 1,288,020 triangles / 14 draw calls. Native survey uses one triangle.
+- Browser integration test attempted but installed Chromium launcher has no executable binary. Real Android/WebGL driver FPS, touch UX, and GitHub Pages deployment not verified. If shader initialization fails, old Canvas survey is available; it does not have low-orbit perspective or monument rendering.

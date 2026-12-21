@@ -1,0 +1,275 @@
+/* ==========================================================================
+   WEB-CP001 // INDUSTRIAL STEEL BLAST DOORS & OPUS MACHINA LOCK
+   ========================================================================== */
+#blast-doors {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  pointer-events: none;
+  visibility: hidden;
+  overflow: hidden;
+}
+
+#blast-doors.active {
+  visibility: visible;
+  pointer-events: all;
+}
+
+.door-leaf {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50.5%;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 2px,
+      transparent 2px,
+      transparent 14px
+    ),
+    linear-gradient(180deg, #1b1e23 0%, #111317 48%, #181a1f 100%);
+  box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.85);
+  will-change: transform;
+  overflow: hidden;
+}
+
+.door-left {
+  left: 0;
+  border-right: 4px solid #090a0c;
+  transform: translateX(-102%);
+}
+
+.door-right {
+  right: 0;
+  border-left: 4px solid #090a0c;
+  transform: translateX(102%);
+}
+
+.door-left::after,
+.door-right::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 14px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #c48b1c 0px,
+    #c48b1c 12px,
+    #141518 12px,
+    #141518 24px
+  );
+  opacity: 0.72;
+}
+
+.door-left::after { right: 0; }
+.door-right::after { left: 0; }
+
+/* Door States */
+#blast-doors.closing .door-left {
+  animation: slamLeft 0.28s cubic-bezier(0.75, 0, 0.9, 1) forwards;
+}
+#blast-doors.closing .door-right {
+  animation: slamRight 0.28s cubic-bezier(0.75, 0, 0.9, 1) forwards;
+}
+
+#blast-doors.locked .door-left { transform: translateX(0%); }
+#blast-doors.locked .door-right { transform: translateX(0%); }
+
+/* Heavy 1000ms stuttering hydraulic opening */
+#blast-doors.opening .door-left {
+  animation: openStutterLeft 1s linear forwards;
+}
+#blast-doors.opening .door-right {
+  animation: openStutterRight 1s linear forwards;
+}
+
+@keyframes slamLeft {
+  0% { transform: translateX(-102%); }
+  85% { transform: translateX(0.5%); }
+  93% { transform: translateX(-1.2%); }
+  100% { transform: translateX(0%); }
+}
+
+@keyframes slamRight {
+  0% { transform: translateX(102%); }
+  85% { transform: translateX(-0.5%); }
+  93% { transform: translateX(1.2%); }
+  100% { transform: translateX(0%); }
+}
+
+@keyframes openStutterLeft {
+  0%   { transform: translate(0%, 0px); }
+  10%  { transform: translate(-4%, 1.5px); }
+  18%  { transform: translate(-3.2%, -1px); }
+  28%  { transform: translate(-11%, 1px); }
+  38%  { transform: translate(-10.5%, -1.5px); }
+  48%  { transform: translate(-12.5%, 1px); }
+  56%  { transform: translate(-26%, 0px); }
+  72%  { transform: translate(-62%, -0.5px); }
+  100% { transform: translate(-103%, 0px); }
+}
+
+@keyframes openStutterRight {
+  0%   { transform: translate(0%, 0px); }
+  10%  { transform: translate(4%, -1.5px); }
+  18%  { transform: translate(3.2%, 1px); }
+  28%  { transform: translate(11%, -1px); }
+  38%  { transform: translate(10.5%, 1.5px); }
+  48%  { transform: translate(12.5%, -1px); }
+  56%  { transform: translate(26%, 0px); }
+  72%  { transform: translate(62%, 0.5px); }
+  100% { transform: translate(103%, 0px); }
+}
+
+/* Random Industrial Damage Elements */
+.door-dent {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(0, 0, 0, 0.75), rgba(55, 60, 68, 0.22) 65%, transparent 100%);
+  box-shadow: inset 2px 3px 6px rgba(0, 0, 0, 0.85), 1px 1px 2px rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+
+.door-scratch {
+  position: absolute;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(190, 200, 210, 0.45), rgba(0, 0, 0, 0.75), transparent);
+  pointer-events: none;
+}
+
+.door-soot {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(8, 7, 6, 0.72) 0%, rgba(28, 22, 16, 0.28) 55%, transparent 100%);
+  pointer-events: none;
+}
+
+.door-patch {
+  position: absolute;
+  background: linear-gradient(135deg, #272b31, #191c20);
+  border: 1px solid rgba(0, 0, 0, 0.85);
+  box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.7), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  pointer-events: none;
+}
+
+.door-patch::before,
+.door-patch::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #444a54;
+  box-shadow: 0 1px 1px #000;
+}
+
+.door-patch::before { top: 4px; left: 4px; }
+.door-patch::after { bottom: 4px; right: 4px; }
+
+/* Center Seam Flash */
+.seam-flash {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  transform: translateX(-50%);
+  background: var(--accent);
+  box-shadow: 0 0 28px 6px var(--accent-glow);
+  opacity: 0;
+  pointer-events: none;
+}
+
+#blast-doors.flash .seam-flash {
+  animation: seamFlashAnim 0.25s ease-out;
+}
+
+@keyframes seamFlashAnim {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Center Opus Machina Lock Hub */
+.door-lock-hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.88);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  opacity: 0;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  z-index: 1510;
+  pointer-events: none;
+}
+
+#blast-doors.locked .door-lock-hub {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+#blast-doors.opening .door-lock-hub {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(1.12);
+  transition: opacity 0.25s ease, transform 0.3s ease;
+}
+
+.opus-svg {
+  width: min(210px, 52vw);
+  height: min(210px, 52vw);
+  filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.95));
+}
+
+#gear-outer,
+#gear-inner {
+  transform-origin: 120px 120px;
+}
+
+#blast-doors.ratchet #gear-outer {
+  animation: ratchetOuter 0.65s ease-in-out forwards;
+}
+
+#blast-doors.ratchet #gear-inner {
+  animation: ratchetInner 0.65s ease-in-out forwards;
+}
+
+@keyframes ratchetOuter {
+  0%   { transform: rotate(0deg); }
+  24%  { transform: rotate(64deg); }
+  32%  { transform: rotate(58deg); }
+  58%  { transform: rotate(125deg); }
+  66%  { transform: rotate(118deg); }
+  92%  { transform: rotate(184deg); }
+  100% { transform: rotate(180deg); }
+}
+
+@keyframes ratchetInner {
+  0%   { transform: rotate(0deg); }
+  28%  { transform: rotate(-44deg); }
+  36%  { transform: rotate(-38deg); }
+  66%  { transform: rotate(-86deg); }
+  74%  { transform: rotate(-80deg); }
+  100% { transform: rotate(-120deg); }
+}
+
+.opus-glow {
+  fill: var(--accent);
+  filter: drop-shadow(0 0 6px var(--accent-glow));
+  transition: fill 0.2s ease;
+}
+
+.door-telemetry {
+  background: rgba(8, 10, 13, 0.92);
+  border: 1px solid var(--accent);
+  padding: 7px 14px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  text-align: center;
+  text-shadow: 0 0 10px var(--accent-glow);
+  white-space: nowrap;
+}

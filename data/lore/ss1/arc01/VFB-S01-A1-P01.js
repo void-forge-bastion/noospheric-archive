@@ -1,0 +1,15 @@
+/* AUTO-GENERATED CANON MODULE // VFB-S01-A1-P01 // DO NOT EDIT MANUALLY */
+window.ARCHIVE_LOAD_CHAPTER("VFB-S01-A1-P01", {
+  "id": "VFB-S01-A1-P01",
+  "season": "SEASON 1",
+  "seasonKey": "ss1",
+  "arcNum": 1,
+  "arc": "SS1 // ARC 1: THE AWAKENING & THE FORBIDDEN SALVAGE",
+  "label": "Part 1: CANTICLE OF AWAKENING: Excavation of a Dormant Warl...",
+  "meta": "ID: VFB-S01-A1-P01 // SOURCE: SS1 VOID-FORGE BASTION (CANON)",
+  "title": "[MOC / Narrative WIP] 01001111 01001101 01001110 01001001 // CANTICLE OF AWAKENING: Excavation of a Dormant Warlord Titan chassis. The Flesh is Weak, the Machine is Eternal!",
+  "contentWarning": "",
+  "wordCount": 332,
+  "sha256": "f771a9baae7a98dc7a899e2bfc6ae1b1791b74648c9d724d1420493899d8b09e",
+  "html": "<div class=\"prose-quote\">+++ ARCHIVUM MECHANICUM // LITANY OF RESURRECTION +++</div>\n<p>CLEARANCE LEVEL: CRIMSON-VERMILION</p>\n<p>EXPEDITION: Explorator Fleet Ferrum Vow</p>\n<p>LOCATION: Ash Wastes of Manufactorum Sub-Sector IX, Desolate Fringe</p>\n<p>&quot;A ferro et igne, Omnissiah nos liberet.</p>\n<p>From the weakness of the flesh, the Sacred Iron delivers us!&quot;</p>\n<p>PRAISE BE TO THE MACHINE GOD!</p>\n<p>After ten millennia entombed beneath radioactive bedrock and calcified slag, the primary plasma conduits of an ancient Mars-pattern Warlord Titan have answered our binharic prayers with holy, volatile tremors!</p>\n<p>SANCTIFIED RECONNAISSANCE SCAN:</p>\n<p>The Right Arm of Wrath: A pristine Belicosa Volcano Cannon is coupled to the primary generator, cold-docked but thrumming with the channeled fury of a collapsing star.</p>\n<p>The Left Arm of Ruin: The Sunfury Plasma Annihilator stands vigil, its magnetic containment coils primed to vent incandescent solar fury upon the blasphemer and the heretic.</p>\n<p>The Crown of Retribution: Twin dorsal Apocalypse Missile Launchers are locked in highangle ascension, awaiting the final firing catechisms to saturate the heavens with wrath.</p>\n<p>Penance of Locomotion: The ancient A-frame hydraulic leg struts remain shattered, torn away during the apocalyptic planetary sieges of the ancient war. Yet bone may turn to ash, but the blessed Machine Spirit endures! The Tech-Acolytes toil amidst the sparks to forge sacred load-bearing limbs from raw adamantine alloy!</p>\n<p>DISPOSITION OF THE CRUSADE FORCE:</p>\n<p>The revered Magos Artificer personally administers the Rites of Awakening with the Omnissian Cog-Axe held high. An honor guard of the XIII Legion stands vigilant perimeter watch with bolters chambered, whilst a towering Reaver-class God-Engine tolls its war-horns in the fog, guarding its elder brother against the lurking shadows of the Warp!</p>\n<p>01010100 01001111 01001100 01001100 00100000 01010100 01001000 01000101 00100000 01000010 01000101 01001100 01001100</p>\n<p>(Toll the Bell of Awakening thrice! Apply the Sacred Unguents! Chant the Canticles of Activation! The Titan Shall Walk!)</p>\n<p>(100% custom physical brick MOC. Upper torso, carapace armor, and weapons fully constructed; moving on to engineering heavy-duty Technic load-bearing legs next!)</p>"
+});

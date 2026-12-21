@@ -1,0 +1,98 @@
+[
+  {
+    "id": "VFB-CW-P01",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 1: Free-Trader 'Cinder-Wagon'",
+    "contentWarning": "",
+    "wordCount": 1215,
+    "sha256": "f989ff150a4dbfb3f3fc242600863970f6519d512c9267516a50a6059147ca27",
+    "path": "data/lore/cinder_wagon/VFB-CW-P01.js"
+  },
+  {
+    "id": "VFB-CW-P02",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 2: The Tidal Corridor",
+    "contentWarning": "",
+    "wordCount": 1009,
+    "sha256": "14f4bdab522dad18605be84e9a92b6645ff5f6654d172334d4bc54d3185e141a",
+    "path": "data/lore/cinder_wagon/VFB-CW-P02.js"
+  },
+  {
+    "id": "VFB-CW-P03",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 3: Ledgers and Static",
+    "contentWarning": "",
+    "wordCount": 1246,
+    "sha256": "b8806765ca251e4efc619f7e4d1e95af83e0d322e8c1e869a34df3b8ff1037ae",
+    "path": "data/lore/cinder_wagon/VFB-CW-P03.js"
+  },
+  {
+    "id": "VFB-CW-P04",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 4: Three Lanterns in Line",
+    "contentWarning": "",
+    "wordCount": 952,
+    "sha256": "3f641d64ceb654ccfeb36e602aa37746a4d7355bf01625e052e6a6d368677ae3",
+    "path": "data/lore/cinder_wagon/VFB-CW-P04.js"
+  },
+  {
+    "id": "VFB-CW-P05",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 5: Taste of Home",
+    "contentWarning": "",
+    "wordCount": 1033,
+    "sha256": "862aaec311e30e50f42061e76011b13dd4d3a3177d36d49e11b9dcd490f06dbf",
+    "path": "data/lore/cinder_wagon/VFB-CW-P05.js"
+  },
+  {
+    "id": "VFB-CW-P06",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 6: Iron Gods in Orbit",
+    "contentWarning": "",
+    "wordCount": 1204,
+    "sha256": "3006dda77df3f87e640b95fa8f8b9e2a893aa59b5c8aa6ed3cd5afa7cd0e58d2",
+    "path": "data/lore/cinder_wagon/VFB-CW-P06.js"
+  },
+  {
+    "id": "VFB-CW-P07",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 7: Fires Beneath the Derelict Hull",
+    "contentWarning": "",
+    "wordCount": 1126,
+    "sha256": "4f7f4944bfcb1dce7cf4e03d75d7c612ff5083611bb02b13b1e89812037e3601",
+    "path": "data/lore/cinder_wagon/VFB-CW-P07.js"
+  },
+  {
+    "id": "VFB-CW-P08",
+    "season": "SPIN-OFF: CINDER-WAGON",
+    "seasonKey": "cinder_wagon",
+    "arcNum": 1,
+    "arc": "SPIN-OFF // FREE-TRADER 'CINDER-WAGON' (RW-19377)",
+    "label": "Part 8: Lights in the Dark",
+    "contentWarning": "",
+    "wordCount": 928,
+    "sha256": "190496163179725f278e575809f79de5b017127ff3f1474f38a8fee172585058",
+    "path": "data/lore/cinder_wagon/VFB-CW-P08.js"
+  }
+]

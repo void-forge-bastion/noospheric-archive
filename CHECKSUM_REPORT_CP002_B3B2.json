@@ -1,0 +1,139 @@
+{
+  "checkpoint": "WEB-CP002-B3B2",
+  "protocol": "RO-001 (100% Verbatim Modular Offline-Safe JS)",
+  "totals": {
+    "murus_parts": 16,
+    "murus_words": 14372,
+    "otar_parts": 15,
+    "otar_words": 17680,
+    "total_live_chapters": 117
+  },
+  "murus": {
+    "VFB-MRS-P01": {
+      "words": 1147,
+      "sha256": "d5351666f639e8b555aacab1261a6cb1d3b33f699ac41892bc803f2c0f7af2a2"
+    },
+    "VFB-MRS-P02": {
+      "words": 1080,
+      "sha256": "c4660472859f19f1fcf2a3889b99151985f40135a84043ccfa0967d4bb6cdab5"
+    },
+    "VFB-MRS-P03": {
+      "words": 1194,
+      "sha256": "ea8eab17c592653e2058814cf7433882d61851555b7828d252ae7d3b3f46d797"
+    },
+    "VFB-MRS-P04": {
+      "words": 1063,
+      "sha256": "05cc48cd7085a9b959cd98efd3d14892216e40b7f74df18db0d89c13ba2a5319"
+    },
+    "VFB-MRS-P05": {
+      "words": 694,
+      "sha256": "26c8cfb2952d037f546b6c876ddc2d34f4c2113107ae79baa83869089e1215d1"
+    },
+    "VFB-MRS-P06": {
+      "words": 849,
+      "sha256": "53f23d4e1b2f5f90e758dc98a94afaf48f7c6b5561fb354c41ab93146cab92e5"
+    },
+    "VFB-MRS-P07": {
+      "words": 732,
+      "sha256": "082d114c759590a091d2616becc627ec239dc6ffb9cb5f0c86d4e91311db88ec"
+    },
+    "VFB-MRS-P08": {
+      "words": 965,
+      "sha256": "896a877054135b9cefd29fca8a1946246d1bbbf2ed6819acc18e56f1e9bbf328"
+    },
+    "VFB-MRS-P09": {
+      "words": 813,
+      "sha256": "8d1629ada552a7a13f59b3c07c65899ecc9ce5c93eaaff035adf1c0a8d357220"
+    },
+    "VFB-MRS-P10": {
+      "words": 665,
+      "sha256": "0d9a037bf3f10d81a36f03930a45f9c59b317afd2800a537bf08c2458b622e8d"
+    },
+    "VFB-MRS-P11": {
+      "words": 978,
+      "sha256": "0fae1331bf14b98344f1729474ce49d0e6ea21a914971ecacb470d0957980124"
+    },
+    "VFB-MRS-P12": {
+      "words": 673,
+      "sha256": "45544cd429a594c25cc08fad4726aca9595a23df6ac18a79189adfe02bf0e4aa"
+    },
+    "VFB-MRS-P13": {
+      "words": 770,
+      "sha256": "ee9580535600580ca97d02a8f2908191f4e21f33d7e029d34968e44fb5f5d70a"
+    },
+    "VFB-MRS-P14": {
+      "words": 715,
+      "sha256": "0f71990073a866d23f3aeb5278784e45637dc9a8df4d4ac72972f9b266bd1790"
+    },
+    "VFB-MRS-P15": {
+      "words": 903,
+      "sha256": "95abb18959a9654ad77431e5c32d80c781b1eb26aa9c360dbccef5414b44323c"
+    },
+    "VFB-MRS-P16": {
+      "words": 1131,
+      "sha256": "133e16f52df35f948cc8803d306f621b36827ca69894ee851c1be8f23ebac29b"
+    }
+  },
+  "otar": {
+    "VFB-OTR-P01": {
+      "words": 1609,
+      "sha256": "34d0f4069121d280d582c267c960b8fb72ade1ff2c632881cbacf2841de744f7"
+    },
+    "VFB-OTR-P02": {
+      "words": 895,
+      "sha256": "4115dc84cdf144e4f57a013595555f1ce3115a3c8ad069606d7dae01ce88bc51"
+    },
+    "VFB-OTR-P03": {
+      "words": 915,
+      "sha256": "d5544eda7fc003dd46408487efc4c86d62d5dffc7fa0bcdb6c271110d73d8a5e"
+    },
+    "VFB-OTR-P04": {
+      "words": 1137,
+      "sha256": "3cbb5d2367b8a3c1aafba7cf6c005560a99b02d9ac1e6b8df462fe5697553480"
+    },
+    "VFB-OTR-P05": {
+      "words": 1225,
+      "sha256": "4afdfa9caab0d9f4acced8d27ade41bbff8d2a4750c791c8dbaea2a01fc6ee7c"
+    },
+    "VFB-OTR-P06": {
+      "words": 954,
+      "sha256": "cce648192633b2e865c5cd30d8f0f28df20a12d0c3f27bd75773bdbfb15d87b1"
+    },
+    "VFB-OTR-P07": {
+      "words": 812,
+      "sha256": "b364272f02f0e454c47fc3778ad5ea434af2e4b1b7aed9afce0b0fb15b2e91bf"
+    },
+    "VFB-OTR-P08": {
+      "words": 771,
+      "sha256": "1fd9499253ec728489ab975dabb8a1a2fe84afc0fb569cbc5619c01ba2c73343"
+    },
+    "VFB-OTR-P09": {
+      "words": 840,
+      "sha256": "01c4caea01fc8cba300ef7fded4ea29a7b773b4afc244589b4c0c149914b8d38"
+    },
+    "VFB-OTR-P10": {
+      "words": 835,
+      "sha256": "0a39d04b29332a8897c595f529ac775d105170ed0ba12b1e8a3218c1602baa87"
+    },
+    "VFB-OTR-P11": {
+      "words": 895,
+      "sha256": "c3a984b8d610b953f9da7f5cd3c908950859a8d3dc327d91e065e184a3d104d9"
+    },
+    "VFB-OTR-P12": {
+      "words": 1143,
+      "sha256": "9e9d2131a0735b6d61d1f63f0d56b578070e43f690ffe11e06395621c4f9e1cf"
+    },
+    "VFB-OTR-P13": {
+      "words": 1114,
+      "sha256": "778c73d1a4e6ac45d82aaf7547a83ec8500502eeca1ad449c32fa736fbb33105"
+    },
+    "VFB-OTR-P14": {
+      "words": 1220,
+      "sha256": "6576d958dd1e4ddc0b1a744aeb13cc45a7d4d87920f38f3f6d64fd58df9f0da1"
+    },
+    "VFB-OTR-P15": {
+      "words": 3315,
+      "sha256": "ba3774321b877f6829de1b6e9e3b02d5bd70176f7253bda3def7cd87a9076d72"
+    }
+  }
+}

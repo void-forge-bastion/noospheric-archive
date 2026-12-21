@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>NOOSPHERIC ARCHIVE // VOID-FORGE BASTION &amp; PROJECT AIDA</title>
+
+  <!-- Modular Stylesheets (WEB-CP001) -->
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/boot.css" />
+  <link rel="stylesheet" href="css/blast-doors.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/cartography.css" />
+  <link rel="stylesheet" href="css/orbital-forge.css?v=cp009" />
+
+<style>
+  .registry-tab-btn.active { background: #ff9e44 !important; color: #0b0d10 !important; font-weight: bold; }
+  .reg-card { border: 1px solid rgba(255,158,68,0.22); background: rgba(18,22,28,0.92); padding: 0.85rem; font-family: monospace; }
+  .reg-card-head { display:flex; justify-content:space-between; font-size:0.72rem; color:#ff9e44; margin-bottom:0.35rem; }
+  .reg-title { font-size:0.95rem; font-weight:bold; color:#f0f6fc; margin-bottom:0.25rem; }
+  .reg-meta { font-size:0.75rem; color:#8b949e; margin-bottom:0.5rem; }
+  .reg-body { font-size:0.82rem; color:#c9d1d9; line-height:1.45; font-family: sans-serif; }
+</style>
+
+</head>
+<body class="fx-enabled" data-sector="hub">
+  <!-- Dynamic Background Canvas & CRT Overlay -->
+  <canvas id="cogitator-bg"></canvas>
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       BOOT / ROLEPLAY COGITATOR AUTHENTICATION SCREEN
+       ======================================================================== -->
+  <section id="boot-screen" aria-label="Cogitator Authentication">
+    <button id="btn-skip-boot" type="button">[SKIP // BYPASS]</button>
+
+    <div class="boot-box">
+      <div class="boot-header">
+        <span>NOOSPHERIC TERMINAL v4.12</span>
+        <span>UI ROLEPLAY // SIGMA</span>
+      </div>
+      <div class="boot-title">COGITATOR AUTHENTICATION</div>
+      <p class="boot-sub">
+        Archive Node: <strong>Void-Forge Bastion</strong> &amp; <strong>RW-19377 // Project Aida</strong>.
+        Confirm terminal handshake to unseal bulkhead.
+      </p>
+
+      <div class="boot-field">
+        <label class="boot-label" for="boot-uid">USER_ID // MAGOS DESIGNATION</label>
+        <input id="boot-uid" class="boot-input" type="text" value="MAGOS_T.MURUS // LEGIO_MURUS" readonly />
+      </div>
+
+      <div class="boot-field">
+        <label class="boot-label" for="boot-key">CIPHER_KEY // OMNISSIAN HASH</label>
+        <input id="boot-key" class="boot-input" type="password" value="01001101-MURUS-942" readonly />
+      </div>
+
+      <div id="boot-status" class="boot-status">STATUS: CREDENTIALS LOADED // AWAITING MANUAL CONFIRMATION</div>
+
+      <button id="btn-boot-login" type="button">[ AUTHENTICATE // LOGIN ]</button>
+    </div>
+
+    <div id="boot-loader" class="boot-loader-wrap">
+      <div class="boot-loader-meta">
+        <span id="boot-loader-task">INITIALIZING NOOSPHERIC LINK...</span>
+        <span id="boot-loader-pct">0%</span>
+      </div>
+      <div class="boot-bar-track">
+        <div id="boot-bar-fill" class="boot-bar-fill"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       INDUSTRIAL BLAST DOORS + OPUS MACHINA SVG LOCK
+       ======================================================================== -->
+  <div id="blast-doors" aria-hidden="true">
+    <div id="door-left" class="door-leaf door-left"></div>
+    <div id="door-right" class="door-leaf door-right"></div>
+    <div class="seam-flash"></div>
+
+    <div class="door-lock-hub">
+      <svg class="opus-svg" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="boneGrad" cx="62%" cy="38%" r="60%">
+            <stop offset="0%" stop-color="#f2e6cf" />
+            <stop offset="55%" stop-color="#cbb897" />
+            <stop offset="100%" stop-color="#6b5c46" />
+          </radialGradient>
+          <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#586370" />
+            <stop offset="45%" stop-color="#2b313a" />
+            <stop offset="100%" stop-color="#12151a" />
+          </linearGradient>
+          <linearGradient id="gearSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#6d7886" />
+            <stop offset="50%" stop-color="#353c46" />
+            <stop offset="100%" stop-color="#191d22" />
+          </linearGradient>
+          <clipPath id="innerCircleClip">
+            <circle cx="120" cy="120" r="76" />
+          </clipPath>
+        </defs>
+
+        <!-- Outer Heavy Rotating Gear -->
+        <g id="gear-outer">
+          <g fill="url(#gearSteel)" stroke="#090b0e" stroke-width="2">
+            <rect x="108" y="8" width="24" height="24" rx="2" />
+            <rect x="108" y="208" width="24" height="24" rx="2" />
+            <rect x="8" y="108" width="24" height="24" rx="2" />
+            <rect x="208" y="108" width="24" height="24" rx="2" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(30 120 120)" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(60 120 120)" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(120 120 120)" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(150 120 120)" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(210 120 120)" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(240 120 120)" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(300 120 120)" />
+            <rect x="108" y="8" width="24" height="24" rx="2" transform="rotate(330 120 120)" />
+          </g>
+          <circle cx="120" cy="120" r="96" fill="url(#gearSteel)" stroke="#090b0e" stroke-width="3" />
+          <circle cx="120" cy="120" r="84" fill="#13161b" stroke="#535d6b" stroke-width="2" />
+          <g fill="#8c96a4" stroke="#0c0e11" stroke-width="1">
+            <circle cx="120" cy="30" r="3" />
+            <circle cx="120" cy="210" r="3" />
+            <circle cx="30" cy="120" r="3" />
+            <circle cx="210" cy="120" r="3" />
+            <circle cx="56" cy="56" r="3" />
+            <circle cx="184" cy="56" r="3" />
+            <circle cx="56" cy="184" r="3" />
+            <circle cx="184" cy="184" r="3" />
+          </g>
+        </g>
+
+        <!-- Inner Counter-Rotating Locking Ring -->
+        <g id="gear-inner">
+          <circle cx="120" cy="120" r="80" fill="none" stroke="#8a7248" stroke-width="4" stroke-dasharray="14 8" />
+        </g>
+
+        <!-- Split Yin-Yang Background Inside Ring -->
+        <g clip-path="url(#innerCircleClip)">
+          <rect x="44" y="44" width="76" height="152" fill="#d9c6a3" />
+          <path d="M52 72 L70 84 L66 96 M58 158 L76 146 M82 54 L90 68" stroke="#6f5f47" stroke-width="1.2" fill="none" opacity="0.65" />
+          <rect x="120" y="44" width="76" height="152" fill="#15191f" />
+          <path d="M180 78 L164 92 M176 154 L158 142" stroke="#3c4450" stroke-width="1.2" fill="none" opacity="0.7" />
+        </g>
+
+        <!-- Center Skull: Left Half Bionic / Right Half Bone -->
+        <g id="opus-skull">
+          <path d="M74 114 C56 122, 56 150, 78 154" fill="none" stroke="#181c22" stroke-width="6" />
+          <path d="M74 114 C56 122, 56 150, 78 154" fill="none" stroke="#586370" stroke-width="2" stroke-dasharray="3 3" />
+
+          <path d="M120 64 C90 64, 72 82, 72 110 C72 126, 78 136, 86 144 L86 164 L120 164 Z"
+                fill="url(#steelGrad)" stroke="#090b0e" stroke-width="2.5" />
+          <rect x="84" y="102" width="36" height="32" rx="4" fill="#1f242c" stroke="#090b0e" stroke-width="2" />
+          <circle cx="101" cy="118" r="13" fill="#111418" stroke="#636e7d" stroke-width="2" />
+          <circle cx="101" cy="118" r="7" class="opus-glow" />
+          <circle cx="99" cy="116" r="2.2" fill="#ffffff" opacity="0.85" />
+          <circle cx="111" cy="105" r="3" class="opus-glow" />
+          <g fill="#4a5360" stroke="#0c0e11" stroke-width="1.2">
+            <rect x="90" y="150" width="6" height="14" />
+            <rect x="98" y="150" width="6" height="14" />
+            <rect x="106" y="150" width="6" height="14" />
+            <rect x="114" y="150" width="6" height="14" />
+          </g>
+          <circle cx="90" cy="82" r="2.2" fill="#9aa5b5" />
+          <circle cx="108" cy="76" r="2.2" fill="#9aa5b5" />
+
+          <path d="M120 64 C150 64, 168 82, 168 110 C168 124, 162 132, 154 138 C151 144, 150 156, 146 164 L120 164 Z"
+                fill="url(#boneGrad)" stroke="#1b1610" stroke-width="2.5" />
+          <path d="M128 106 C138 102, 154 106, 155 119 C155 130, 142 132, 130 128 C126 122, 126 112, 128 106 Z"
+                fill="#0b0d10" stroke="#2c241b" stroke-width="1.5" />
+          <circle cx="141" cy="117" r="3.5" class="opus-glow" />
+          <path d="M120 127 L129 142 L120 144 Z" fill="#0b0d10" />
+          <g fill="#efe2c6" stroke="#423728" stroke-width="1.2">
+            <path d="M121 151 L126 151 L125 164 L121 164 Z" />
+            <path d="M127 151 L132 151 L131 164 L127 164 Z" />
+            <path d="M133 151 L138 151 L137 163 L133 163 Z" />
+            <path d="M139 151 L144 150 L143 161 L139 162 Z" />
+          </g>
+
+          <circle cx="120" cy="85" r="7" fill="#1a1f26" stroke="#8a96a6" stroke-width="1.8" />
+          <circle cx="120" cy="85" r="3.2" class="opus-glow" />
+          <line x1="120" y1="45" x2="120" y2="195" stroke="#090b0e" stroke-width="2" />
+        </g>
+      </svg>
+
+      <div id="door-telemetry" class="door-telemetry">BULKHEAD SEALED // DECRYPTING SECTOR...</div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MAIN APPLICATION SHELL
+       ======================================================================== -->
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>NOOSPHERIC HUB // MURUS</span>
+      </div>
+      <nav class="nav-group" aria-label="Sector Navigation">
+        <button class="nav-btn active" data-target="hub" type="button">00 // HUB</button>
+        <button class="nav-btn" data-target="bastion" type="button">01 // VOID-FORGE BASTION</button>
+        <button class="nav-btn" data-target="aida" type="button">02 // RW-19377 AIDA</button>
+        <button class="nav-btn" data-target="cartography" type="button">03 // STELLAR CARTOGRAPHY</button>
+        <button id="btn-fx-toggle" class="nav-btn fx-btn" type="button">FX: ON</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- SECTOR 00: HUB -->
+      <section id="view-hub" class="sector-view active">
+        <div class="sector-banner">
+          <div class="sector-kicker">+++ PRIMARY COGITATOR NODE // UNFILTERED ARCHIVE +++</div>
+          <h1 class="decode-target">CENTRAL NOOSPHERIC ARCHIVE</h1>
+          <p>
+            Independent self-hosted portal for <strong>Void-Forge Bastion</strong> (Warhammer 40,000 — Legio Murus)
+            and <strong>Project Aida</strong> (RW-19377 Binary Planetary Climate &amp; Evolutionary Simulation).
+            Modular Canon Integration build <code>WEB-CP004 (117-Part Canon + Automated MOC Gallery + Verified Project Aida CP104 GCM)</code>.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <div class="panel-title">
+              <span>SECTOR 01 // WARHAMMER 40,000</span>
+              <span class="badge">CRIMSON</span>
+            </div>
+            <h2>VOID-FORGE BASTION</h2>
+            <p class="panel-desc">
+              Chronicles of Arch-Magos Tiberius Murus, Void-Forge Bastion, and the god-engines of Legio Murus.
+              Includes modular manuscript reader and Collegia Titanica deployment ledger.
+            </p>
+            <div class="stat-row"><span>BUILD STAGE</span><span>WEB-CP004 // FULL ARCHIVE</span></div>
+            <div class="stat-row"><span>CANON DATA</span><span>117 VERBATIM PARTS + 4 REGISTRIES</span></div>
+            <div class="stat-row"><span>CONTENT RATING</span><span>UNCENSORED GRIMDARK (18+)</span></div>
+            <button class="action-btn" data-jump="bastion" type="button">[ UNSEAL SECTOR 01 ]</button>
+          </article>
+
+          <article class="panel">
+            <div class="panel-title">
+              <span>SECTOR 02 // HARD SCI-FI</span>
+              <span class="badge">CYAN</span>
+            </div>
+            <h2>PROJECT AIDA // RW-19377</h2>
+            <p class="panel-desc">
+              Quantitative planetary modeling of the binary system <strong>Aida &amp; Mir</strong>.
+              Verified LMDZ Generic GCM (64×48×30, 38×36 Correlated-k) planetary initialization telemetry from Checkpoint CP104.
+            </p>
+            <div class="stat-row"><span>SYSTEM DESIGNATION</span><span>RW-19377-R31-DR2</span></div>
+            <div class="stat-row"><span>GCM CHECKPOINT</span><span>CP104 // PASS (300.05 K)</span></div>
+            <div class="stat-row"><span>VERIFIED DATA</span><span>INTEGRATED (WEB-CP004)</span></div>
+            <button class="action-btn" data-jump="aida" type="button">[ UNSEAL SECTOR 02 ]</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTOR 01: VOID-FORGE BASTION -->
+      <section id="view-bastion" class="sector-view">
+        <div class="sector-banner">
+          <div class="sector-kicker">+++ MARTIAN NOOSPHERE // LEGIO MURUS ARCHIVE +++</div>
+          <h1 class="decode-target">VOID-FORGE BASTION</h1>
+          <p>
+            Manuscript repository and Collegia Titanica deployment ledger.
+            Use the reader controls to adjust typography or disable CRT scanlines during extended reading sessions.
+          </p>
+        </div>
+
+        <div class="subtabs">
+          <button class="nav-btn active" data-subtab="bastion-reader" type="button">[ MANUSCRIPT READER ]</button>
+          <button class="nav-btn" data-subtab="bastion-roster" type="button">[ LEGIO MURUS ROSTER ]</button>
+          <button class="nav-btn" data-subtab="bastion-gallery" type="button">[ PHYSICAL MOC GALLERY ]</button>
+        </div>
+
+        <div id="bastion-reader" class="subtab-panel">
+          <div class="reader-layout">
+            <aside class="panel">
+              <div class="panel-title"><span>DATA-SLATES</span><span id="chapter-count">00</span></div>
+              <div id="season-filter-tabs" class="season-filter-tabs"></div>
+              <div class="chapter-list" id="chapter-list"></div>
+            </aside>
+
+            <article id="reader-panel-top" class="panel">
+              <div class="reader-toolbar">
+                <span id="reader-meta" class="reader-meta-text">LOADING DATA-SLATE...</span>
+                <div class="reader-controls">
+                  <button id="btn-font-dec" class="nav-btn" type="button">A-</button>
+                  <button id="btn-font-inc" class="nav-btn" type="button">A+</button>
+                </div>
+              </div>
+              <div id="reader-body" class="prose-container"></div>
+              <div class="reader-footer-nav">
+                <button id="btn-prev-chapter" class="nav-btn" type="button">[ &lt; PREV PART ]</button>
+                <span id="chapter-progress-label" style="font-size:11px; color:var(--text-dim);">DATA-SLATE 1 / 31</span>
+                <button id="btn-next-chapter" class="nav-btn" type="button">[ NEXT PART &gt; ]</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="bastion-roster" class="subtab-panel" style="display:none;">
+          <div class="panel">
+            <div class="panel-title">
+              <span>COLLEGIA TITANICA // LEGIO MURUS DEPLOYMENT LEDGER</span>
+              <span id="titan-era-badge" class="badge ok">VERIFIED CANON // END OF SS2</span>
+            </div>
+            <div id="titan-era-tabs" class="titan-era-tabs"></div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>DESIGNATION &amp; FACTION</th>
+                    <th>CLASS &amp; SCALE</th>
+                    <th>VERIFIED LOADOUT</th>
+                    <th>CREW / SPIRIT</th>
+                    <th>STATUS &amp; SOURCE</th>
+                  </tr>
+                </thead>
+                <tbody id="titan-roster-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="bastion-gallery" class="subtab-panel" style="display:none;">
+          <div class="panel">
+            <div class="panel-title">
+              <span>PHYSICAL BRICK MOC ARCHIVE // 28MM SCALE LEGIO MURUS</span>
+              <span id="gallery-count-badge" class="badge ok">0 PICT-CAPTURES</span>
+            </div>
+            <div id="gallery-filter-tabs" class="season-filter-tabs"></div>
+            <div id="gallery-active-header" class="gallery-active-header"></div>
+            <div id="gallery-grid" class="gallery-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTOR 02: PROJECT AIDA -->
+      <section id="view-aida" class="sector-view">
+        <div class="sector-banner">
+          <div class="sector-kicker">+++ EXOPLANETARY TELEMETRY // RW-19377-R31-DR2 +++</div>
+          <h1 class="decode-target">PROJECT AIDA // BINARY CLIMATE SOLVER</h1>
+          <p>
+            <strong>Verified LMDZ Generic GCM Telemetry</strong> for the ocean world <strong>Aida</strong> (<code>CP104_AIDA_INIT_REPORT.json</code> // <code>PASS_CP104_AIDA_PLANETARY_INIT</code>).
+            Default oscilloscope state is anchored to verified Day-1 GCM outputs (<code>Ts = 300.05 K</code>, <code>ASR = 314.18 W/m²</code>, <code>OLR = 260.13 W/m²</code>).
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-title">
+              <span>RADIATIVE OSCILLOSCOPE // CP104 ANCHORED</span>
+              <span id="aida-mode-badge" class="badge ok">VERIFIED CP104</span>
+            </div>
+            <div class="scope-wrap">
+              <canvas id="aida-scope"></canvas>
+            </div>
+            <div class="stat-row"><span>NET SKY FLUX (illustrative)</span><span id="out-flux">242.8 W/m²</span></div>
+            <div class="stat-row"><span>HEATING RATE (illustrative)</span><span id="out-dtrad">+0.42 K/day</span></div>
+            <div class="stat-row"><span>MEAN SURFACE TEMP (Ts)</span><span id="out-temp">289.4 K (16.3 °C)</span></div>
+            <div class="stat-row"><span>CLIMATE REGIME</span><span id="out-regime" style="color:var(--ok);">TEMPERATE EQUILIBRIUM</span></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-title">
+              <span>BOUNDARY CONDITION PARAMETERS</span>
+              <span class="badge">INTERACTIVE</span>
+            </div>
+            <div class="slider-group">
+              <div class="slider-item">
+                <label for="sl-ecc">
+                  <span>ORBITAL ECCENTRICITY (e)</span>
+                  <strong id="val-ecc">0.12</strong>
+                </label>
+                <input id="sl-ecc" type="range" min="0.00" max="0.45" step="0.01" value="0.12" />
+              </div>
+
+              <div class="slider-item">
+                <label for="sl-h2o">
+                  <span>H₂O VAPOR SCALE (RELATIVE TO CP104)</span>
+                  <strong id="val-h2o">1.0× (CP104)</strong>
+                </label>
+                <input id="sl-h2o" type="range" min="0.2" max="6.0" step="0.1" value="1.8" />
+              </div>
+
+              <div class="slider-item">
+                <label for="sl-mir">
+                  <span>MIR BINARY FLUX PERTURBATION (%)</span>
+                  <strong id="val-mir">+8%</strong>
+                </label>
+                <input id="sl-mir" type="range" min="0" max="35" step="1" value="8" />
+              </div>
+            </div>
+
+            <div style="margin-top:8px;">
+              <button id="btn-aida-reset" class="action-btn" type="button">[ RESET TO VERIFIED CP104 BASELINE ]</button>
+            </div>
+            <div class="panel-title" style="margin-top:14px;">
+              <span>VERIFICATION PIPELINE (RW19377-R31-DR2)</span>
+            </div>
+            <div id="aida-pipeline-body"></div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:18px;">
+          <div class="panel-title">
+            <span>VERIFIED PLANETARY &amp; LMDZ GCM TELEMETRY // CP104_AIDA_INIT_REPORT.JSON</span>
+            <span class="badge ok">PASS // 0 NaNs</span>
+          </div>
+          <div id="aida-specs-body"></div>
+        </div>
+      </section>
+    
+
+      <!-- SECTOR 03: STELLAR CARTOGRAPHY (CP005-A) -->
+      <section id="view-cartography" class="sector-view">
+        <div class="sector-banner">
+          <div class="sector-kicker">+++ NOOSPHERIC ATLAS // SUB-SECTOR IX // CP006 +++</div>
+          <h1 class="decode-target">SECTOR 03 // STELLAR CARTOGRAPHY</h1>
+          <p>
+            Interactive hierarchical star map for <strong>CD-942</strong>, <strong>CD-941</strong>, and <strong>RW-19377</strong>.
+            Drag to pan, scroll or pinch to zoom, and click any star or planet to inspect its dossier.
+          </p>
+        </div>
+
+        <div id="starmap-orbital-host" class="panel" hidden></div>
+        <div id="starmap-atlas-layout" class="cartography-layout">
+          <div class="panel">
+            <div class="panel-title">
+              <span>HIERARCHICAL STAR ATLAS</span>
+              <div style="display:flex; gap:6px; align-items:center;">
+                <select id="starmap-era-select" class="nav-btn" aria-label="Historical Era"></select>
+              </div>
+            </div>
+            <div id="starmap-system-buttons" class="starmap-toolbar"></div>
+            <div class="starmap-toolbar">
+              <button id="btn-starmap-play" class="nav-btn" type="button">[ PAUSE ]</button>
+              <button id="btn-starmap-speed" class="nav-btn" type="button">SPEED: 1×</button>
+              <button id="btn-starmap-orbits" class="nav-btn active" type="button">ORBITS</button>
+              <button id="btn-starmap-labels" class="nav-btn active" type="button">LABELS</button>
+              <button id="btn-starmap-reset" class="nav-btn" type="button">RESET VIEW</button>
+            </div>
+            <div id="starmap-body-buttons" class="starmap-toolbar" aria-label="Planet selection"></div>
+            <div class="starmap-canvas-wrap">
+              <canvas id="starmap-canvas"></canvas>
+            </div>
+            <div class="starmap-hud">
+              <span id="starmap-hud-mode">VIEW: SUB-SECTOR IX // 1×</span>
+              <span id="starmap-hud-zoom">ZOOM: 1.00×</span>
+            </div>
+          </div>
+
+          <aside class="panel">
+            <div class="panel-title">
+              <span>CARTOGRAPHIC DOSSIER</span>
+              <span id="starmap-dossier-badge" class="badge ok">SUB-SECTOR IX</span>
+            </div>
+            <div id="starmap-dossier-body"></div>
+
+          </aside>
+        </div>
+        <section id="atlas-timeline" class="panel atlas-timeline" aria-labelledby="atlas-timeline-title">
+          <div class="panel-title"><span id="atlas-timeline-title">CHRONICLE // HISTORICAL NAVIGATOR</span><span id="atlas-timeline-count" class="badge ok"></span></div>
+          <div class="atlas-timeline-tools">
+            <label>LOCATION<select id="atlas-timeline-filter" class="nav-btn"></select></label>
+            <label>SEARCH RECORDS<input id="atlas-timeline-search" type="search" placeholder="Event, chapter, cycle…" autocomplete="off"></label>
+            <button id="atlas-timeline-clear" class="nav-btn" type="button">CLEAR</button>
+          </div>
+          <p class="starmap-note">Registry chronology uses mixed date systems. Only explicit snapshots change the Bastion's era. Related records are listed separately from dated events.</p>
+          <div class="atlas-timeline-grid">
+            <div id="atlas-timeline-list" class="atlas-timeline-list" aria-label="Historical records"></div>
+            <div id="atlas-timeline-detail" class="atlas-timeline-detail" aria-live="polite"></div>
+          </div>
+          <p id="atlas-timeline-status" class="starmap-note" role="status"></p>
+        </section>
+      </section>
+
+    <!-- CANON REGISTRY: PERSONNEL, FACTIONS, TIMELINE (WEB-CP002-B3) -->
+    <section id="registry-panel" class="cog-panel" style="margin-top: 1.5rem; padding: 1.25rem; border: 1px solid rgba(255,158,68,0.28); background: rgba(12,14,18,0.88);">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem; border-bottom:1px solid rgba(255,158,68,0.2); padding-bottom:0.75rem;">
+        <div style="font-family:monospace; color:#ff9e44; letter-spacing:0.12em; font-size:0.9rem;">++ NOOSPHERIC CANON REGISTRY // SUB-SECTOR IX &amp; MARS ++</div>
+        <div style="display:flex; gap:0.5rem;">
+          <button class="registry-tab-btn active" data-reg="personnel" style="cursor:pointer; padding:0.35rem 0.75rem; background:#1c2128; color:#ff9e44; border:1px solid #ff9e44; font-family:monospace; font-size:0.78rem;">PERSONNEL (21)</button>
+          <button class="registry-tab-btn" data-reg="factions" style="cursor:pointer; padding:0.35rem 0.75rem; background:#1c2128; color:#c9d1d9; border:1px solid rgba(255,158,68,0.35); font-family:monospace; font-size:0.78rem;">FACTIONS (9)</button>
+          <button class="registry-tab-btn" data-reg="timeline" style="cursor:pointer; padding:0.35rem 0.75rem; background:#1c2128; color:#c9d1d9; border:1px solid rgba(255,158,68,0.35); font-family:monospace; font-size:0.78rem;">TIMELINE (17)</button>
+        </div>
+      </div>
+      <div id="registry-content" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:0.85rem;"></div>
+    </section>
+
+  </main>
+
+    <footer>
+      +++ ARCHIVE INTEGRITY: WEB-CP004 (117-PART CANON + MOC GALLERY + VERIFIED AIDA CP104 GCM) // PRAISE THE OMNISSIAH +++
+    </footer>
+  </div>
+
+
+  <!-- GALLERY LIGHTBOX MODAL (WEB-CP003) -->
+  <div id="gallery-lightbox" class="gallery-lightbox" aria-hidden="true">
+    <button id="lb-close" class="nav-btn lb-close-btn" type="button">[ X // CLOSE ]</button>
+    <div class="lb-stage">
+      <img id="lb-img" src="" alt="" />
+    </div>
+    <div class="lb-bar">
+      <button id="lb-prev" class="nav-btn" type="button">[ &lt; PREV ]</button>
+      <span id="lb-counter">1 / 1</span>
+      <span id="lb-caption"></span>
+      <button id="lb-next" class="nav-btn" type="button">[ NEXT &gt; ]</button>
+    </div>
+  </div>
+
+  <!-- Data Modules (Loaded as JS to run both offline file:// and online without CORS issues) -->
+  <script src="data/lore/manifest.js"></script>
+  <script src="data/registry/titans.js"></script>
+  <script src="data/registry/personnel.js"></script>
+  <script src="data/registry/factions.js"></script>
+  <script src="data/registry/timeline.js"></script>
+  <script src="data/registry/gallery.js"></script>
+  <script src="data/aida/cp104_telemetry.js"></script>
+  <script src="data/registry/star-map.js"></script>
+  <script src="data/registry/atlas-timeline.js"></script>
+
+  <!-- Core JS Modules -->
+  <script src="js/utils.js"></script>
+  <script src="js/boot.js"></script>
+  <script src="js/blast-doors.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/reader.js"></script>
+  <script src="js/registry.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/aida-scope.js"></script>
+  <script src="js/industrial-engine.js?v=cp008"></script>
+  <script src="js/bastion-3d.js?v=cp008"></script>
+  <script src="js/planet-explorer.js?v=cp009"></script>
+  <script src="js/veridian-survey.js?v=cp009"></script>
+  <script src="js/orbital-engine.js?v=cp009"></script>
+  <script src="js/star-map.js"></script>
+  <script src="js/atlas-timeline.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

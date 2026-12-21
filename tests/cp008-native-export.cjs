@@ -1,0 +1,10 @@
+const fs=require('fs');global.window={};const cwd=require('path').resolve(__dirname,'..');require(cwd+'/js/industrial-engine.js');require(cwd+'/js/bastion-3d.js');const m=window.VFBIndustrial,g=window.VFBBastion3D,dir=process.env.QA_DIR||require('path').join(cwd,'.qa-cp008'),quality=Number(process.env.QUALITY||1);fs.mkdirSync(dir,{recursive:true});
+const write=(n,x)=>{fs.writeFileSync(dir+'/'+n+'.bin',Buffer.from(x.buffer,x.byteOffset,x.byteLength));return x.length/10};
+let mesh={hull:write('hull',g.geometry(quality)),planet:write('planet',g.planetGeometry(quality)),beam:write('beam',g.beamGeometry()),machine:write('machine',m.machineryMesh(Math.max(0,quality-1))),gantry:write('gantry',m.gantryMesh()),trolley:write('trolley',m.trolleyMesh()),crate:write('crate',m.crateMesh()),cable:write('cable',m.cableMesh())};for(let i=0;i<4;i++){mesh['ship'+i]=write('ship'+i,m.shipMesh(i,quality===3?2:1));}
+let tex=m.worldTexture();fs.writeFileSync(dir+'/world.bin',tex);const pose=[0,0,0,0,0,1],s0=m.fleetState(0,36,true);
+function poseAt(r,y,a){return [Math.sin(a)*r,y,Math.cos(a)*r,a,0,1]}
+function scene(name,eye,target,time){let list=[['planet',pose,2],['hull',pose,0]];for(const t of m.machineryTransforms())list.push(['machine',t,0]);for(let i=0;i<6;i++){let a=i*Math.PI/3+.12,t=5+(i%2?10.3:11.8);list.push(['gantry',poseAt(t,.15,a),0]);let dock=null;for(let j=i;j<30;j+=6){const s=m.fleetState(j,time,true);if(s.visible)list.push(['ship'+s.kind,[s.x,s.y,s.z,s.yaw,s.pitch,1],0]);if(s.phase==='DOCKED')dock=s;}
+if(dock){const c=m.craneState(dock);list.push(['trolley',[c.x,2.02,c.z,c.yaw,0,1],0],['cable',[c.x,1.81,c.z,c.yaw,0,Math.max(.1,1.81-c.y-.1)],0],['crate',[c.x,c.y,c.z,c.yaw,0,1.25],0]);}else list.push(['trolley',poseAt(t-.62,2.02,a),0]);}
+list.push(['planet',pose,3],['beam',pose,1]);return {name,eye,view:Array.from(g.look(eye,target)),proj:Array.from(g.perspective(.75,900/650,.2,1600)),time,list}}
+const scenes=[scene('overview',[35,12,39],[0,-5,0],36),scene('dock',[9,4.8,25],[2.1,.7,17.4],36),scene('clouds',[51,6,49],[0,-22,0],56)];
+fs.writeFileSync(dir+'/scenes.json',JSON.stringify({mesh,scenes}));

@@ -1,0 +1,107 @@
+{
+  "checkpoint": "WEB-CP002-B3B1",
+  "protocol": "RO-001 (100% Verbatim Modular Offline-Safe JS)",
+  "totals": {
+    "cinder_wagon_parts": 8,
+    "cinder_wagon_words": 8713,
+    "corvus_parts": 15,
+    "corvus_words": 22016,
+    "total_live_chapters": 86
+  },
+  "cinder_wagon": {
+    "VFB-CW-P01": {
+      "words": 1215,
+      "sha256": "f989ff150a4dbfb3f3fc242600863970f6519d512c9267516a50a6059147ca27"
+    },
+    "VFB-CW-P02": {
+      "words": 1009,
+      "sha256": "14f4bdab522dad18605be84e9a92b6645ff5f6654d172334d4bc54d3185e141a"
+    },
+    "VFB-CW-P03": {
+      "words": 1246,
+      "sha256": "b8806765ca251e4efc619f7e4d1e95af83e0d322e8c1e869a34df3b8ff1037ae"
+    },
+    "VFB-CW-P04": {
+      "words": 952,
+      "sha256": "3f641d64ceb654ccfeb36e602aa37746a4d7355bf01625e052e6a6d368677ae3"
+    },
+    "VFB-CW-P05": {
+      "words": 1033,
+      "sha256": "862aaec311e30e50f42061e76011b13dd4d3a3177d36d49e11b9dcd490f06dbf"
+    },
+    "VFB-CW-P06": {
+      "words": 1204,
+      "sha256": "3006dda77df3f87e640b95fa8f8b9e2a893aa59b5c8aa6ed3cd5afa7cd0e58d2"
+    },
+    "VFB-CW-P07": {
+      "words": 1126,
+      "sha256": "4f7f4944bfcb1dce7cf4e03d75d7c612ff5083611bb02b13b1e89812037e3601"
+    },
+    "VFB-CW-P08": {
+      "words": 928,
+      "sha256": "190496163179725f278e575809f79de5b017127ff3f1474f38a8fee172585058"
+    }
+  },
+  "corvus": {
+    "VFB-CRV-P01": {
+      "words": 1094,
+      "sha256": "306e883f2d05d9b65030436e96e145ad0d77a59a36fc9f8271890fdfa97e4915"
+    },
+    "VFB-CRV-P02": {
+      "words": 965,
+      "sha256": "4797c9dd8c0c55d0d3f79f633f4f8ae1182777a1d2fc7e32cf8d0cec1ded4239"
+    },
+    "VFB-CRV-P03": {
+      "words": 1670,
+      "sha256": "5718e75daafdf50f26a6bef3683870c02365811c04c58a675183c0fe2b80fb38"
+    },
+    "VFB-CRV-P04": {
+      "words": 1827,
+      "sha256": "808cdb9b44f2d81e28bfacd90a2a3400c43355deac11d548567b7b7318b36b1b"
+    },
+    "VFB-CRV-P05": {
+      "words": 2272,
+      "sha256": "080c82e5c376a2499f2a2cfd90c61262335f376b04d6a7b219f012f95737c2b2"
+    },
+    "VFB-CRV-P06": {
+      "words": 3008,
+      "sha256": "873f15f0a8fad02323cd7d5ff291246ae77bb92603a05fc24b92f4272a5c587c"
+    },
+    "VFB-CRV-P07": {
+      "words": 1786,
+      "sha256": "0fc01ee2739254c74bef2a936e3ac00a9c8a4d624d0eddf3d4661b82f7b8bd2a"
+    },
+    "VFB-CRV-P08": {
+      "words": 808,
+      "sha256": "ede63fbfb2dc0eb4ab2d22d04ac3776e00985640b4b785ed201cf5fe8b7d90de"
+    },
+    "VFB-CRV-P09": {
+      "words": 1112,
+      "sha256": "d6264d6a380fd1e811599262d68b534d0929bd976f70df3d06bcd3a2a710b8ab"
+    },
+    "VFB-CRV-P10": {
+      "words": 972,
+      "sha256": "595c74fcfdbf9e0ef2b04cdb2f1e8bc039a8218a442695f0497ae255d3428d8c"
+    },
+    "VFB-CRV-P11": {
+      "words": 1062,
+      "sha256": "9c8251cfa16126b1c3665a697e4488ba5e2596145607b5a3fa46176ff0ba2515"
+    },
+    "VFB-CRV-P12": {
+      "words": 1142,
+      "sha256": "3769fb7e9618d6d0778230b650277ed2c71b42a6f72c6dd6b7300bd54599fec1"
+    },
+    "VFB-CRV-P13": {
+      "words": 1491,
+      "sha256": "3746ed31390d40f006fb457acf2735079868255ff5944470d28e9519051a4b70"
+    },
+    "VFB-CRV-P14": {
+      "words": 1285,
+      "sha256": "34efb8f806254818f87f28d3f1be0b85ed4864fea41529f73e8c0c1b0158cf6d"
+    },
+    "VFB-CRV-P15": {
+      "words": 1522,
+      "sha256": "f8a87fa09d8fb0040d3a1faf55e82d5596c1dc448c0586a83e4fd556e76a9915"
+    }
+  }
+}

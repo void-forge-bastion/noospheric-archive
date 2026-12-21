@@ -1,0 +1,130 @@
+/* ==========================================================================
+   WEB-CP005-A // SECTOR 03: STELLAR CARTOGRAPHY STYLES
+   ========================================================================== */
+body[data-sector="cartography"] {
+  --accent: #38e54d;
+  --accent-glow: rgba(56, 229, 77, 0.38);
+  --accent-soft: rgba(56, 229, 77, 0.11);
+  --border-dim: rgba(56, 229, 77, 0.28);
+  --accent-secondary: #68d8ff;
+}
+
+.cartography-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 920px) {
+  .cartography-layout {
+    grid-template-columns: 1fr 340px;
+    align-items: start;
+  }
+}
+
+.starmap-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.starmap-canvas-wrap {
+  position: relative;
+  background: #04070a;
+  border: 1px solid var(--border-dim);
+  overflow: hidden;
+  touch-action: none;
+}
+
+#starmap-canvas {
+  width: 100%;
+  height: 460px;
+  display: block;
+  cursor: grab;
+}
+
+#starmap-canvas.dragging {
+  cursor: grabbing;
+}
+
+.starmap-hud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--text-dim);
+  padding-top: 8px;
+}
+
+.dossier-section {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.12);
+}
+
+.dossier-label {
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.dossier-event {
+  padding: 7px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  margin-bottom: 6px;
+  font-size: 11px;
+}
+
+.dossier-event strong {
+  color: var(--text-main);
+  display: block;
+}
+
+.dossier-link-btn {
+  margin-top: 5px;
+  padding: 4px 8px;
+  font-size: 10px;
+}
+
+.starmap-note {
+  font-size: 11px;
+  color: var(--text-dim);
+  line-height: 1.55;
+}
+
+#view-cartography [hidden] { display:none !important; }
+.cartography-layout > * { min-width:0; }
+#starmap-era-select { max-width:100%; }
+#starmap-body-buttons:empty { display:none; }
+#starmap-orbital-host { min-width:0; }
+
+/* CP005-D // navigable chronology */
+.atlas-timeline {margin-top:18px;min-width:0}
+.atlas-timeline-tools {display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:10px 0}
+.atlas-timeline-tools label {display:grid;gap:5px;font-size:10px;letter-spacing:.06em;color:var(--text-dim);min-width:0;flex:1 1 190px}
+.atlas-timeline-tools input,.atlas-timeline-tools select {width:100%;min-width:0;background:#0b1014;border:1px solid var(--border-dim);color:var(--text-main);font:inherit;font-size:12px;padding:9px;min-height:40px}
+.atlas-timeline-tools select option {background:#0d1014;color:#e6dcc8}
+.atlas-timeline-grid {display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);gap:16px;margin-top:14px}
+.atlas-timeline-list {max-height:460px;overflow:auto;display:grid;align-content:start;gap:5px;min-width:0;scrollbar-color:var(--accent) #0b1014;padding-right:5px}
+.atlas-timeline-list h3,.atlas-timeline-detail h4 {color:var(--accent);font-size:10px;font-weight:normal;letter-spacing:.12em;margin:7px 0}
+.atlas-timeline-event,.atlas-chapter-link {font:inherit;display:grid;gap:5px;text-align:left;white-space:normal;overflow-wrap:anywhere;width:100%;color:var(--text-main);background:#0b1014;border:1px solid var(--border-dim);border-left:2px solid var(--border-dim);padding:9px 12px;cursor:pointer}
+.atlas-timeline-event span,.atlas-chapter-link span {font-size:10px;color:var(--accent-secondary)}
+.atlas-timeline-event strong {font-size:12px;font-weight:600}
+.atlas-timeline-event.selected {background:var(--accent-soft);border-color:var(--accent);border-left-width:3px}
+.atlas-timeline-event:hover,.atlas-chapter-link:hover {border-color:var(--accent);background:var(--accent-soft)}
+.atlas-timeline-detail {min-width:0;background:#0b1014;border:1px solid var(--border-dim);padding:16px;align-self:start;overflow-wrap:anywhere}
+.atlas-timeline-detail h3 {font-size:18px;line-height:1.35;margin:5px 0 10px;color:var(--text-main)}
+.atlas-timeline-detail p {font-size:12px;line-height:1.65;margin:8px 0}
+.atlas-detail-date {font-size:11px;color:var(--accent);letter-spacing:.1em}
+.atlas-detail-location {color:var(--accent-secondary)}
+.atlas-maplinks .nav-btn {margin:3px 4px 3px 0;min-height:38px;white-space:normal;text-align:left}
+.atlas-chapter-links {display:grid;gap:5px}
+.atlas-chapter-link {font-size:11px;min-height:42px}
+#atlas-timeline-status {margin-top:10px}
+.atlas-timeline button:focus-visible,.atlas-timeline input:focus-visible,.atlas-timeline select:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:700px){.atlas-timeline-grid{grid-template-columns:minmax(0,1fr)}.atlas-timeline-list{max-height:280px}.atlas-timeline-detail{padding:12px}.atlas-timeline-tools>button{min-height:40px}.atlas-timeline-event,.atlas-chapter-link{min-height:44px}}

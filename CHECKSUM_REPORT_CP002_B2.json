@@ -1,0 +1,333 @@
+{
+  "checkpoint": "WEB-CP002-B2",
+  "baseSource": "WEB-CP002_Batch1_SS1_Archive_v1.1.zip",
+  "protocol": "RO-001 (Option A: Modular Offline-Safe JS + Companion JSON)",
+  "totals": {
+    "ss1_parts": 31,
+    "ss2_parts": 31,
+    "total_chapters": 62,
+    "ss1_words": 24166,
+    "ss2_words": 47479,
+    "ss1_titans": 10,
+    "ss2_titans": 13
+  },
+  "checksums": {
+    "ss1": {
+      "VFB-S01-A1-P01": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P01.js",
+        "words": 332,
+        "sha256": "f771a9baae7a98dc7a899e2bfc6ae1b1791b74648c9d724d1420493899d8b09e"
+      },
+      "VFB-S01-A1-P02": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P02.js",
+        "words": 253,
+        "sha256": "dbbfc490c9aa597b2484a0a077e749303a959ecadd4dbe00de45c843fae6ede4"
+      },
+      "VFB-S01-A1-P03": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P03.js",
+        "words": 373,
+        "sha256": "0689a8d2f075997e49edd8fdb7050724d6215d7be0a6622ef95982d1ebeab1e9"
+      },
+      "VFB-S01-A1-P04": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P04.js",
+        "words": 311,
+        "sha256": "4c84d7af4a455e16807693aee108ad69a888d1352358e75ec791e1bddb3126b7"
+      },
+      "VFB-S01-A1-P05": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P05.js",
+        "words": 315,
+        "sha256": "848e78739080baf195c2ed793068773f53c5e563cae8c82aff39c3d525e7cfb5"
+      },
+      "VFB-S01-A1-P06": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P06.js",
+        "words": 296,
+        "sha256": "a525086f9a717ae4b9baf8b6c2d46d910d128cb8c46bdb2253ead2cde0a0d21f"
+      },
+      "VFB-S01-A1-P07": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P07.js",
+        "words": 382,
+        "sha256": "1b836162d6a189b2c8ac4df443556f80ee8c87f2e7cb9e1011f35fa3ba51ee7e"
+      },
+      "VFB-S01-A1-P08": {
+        "path": "data/lore/ss1/arc01/VFB-S01-A1-P08.js",
+        "words": 582,
+        "sha256": "89aacbfcdf20dc94282a9b58ffb0dc7e950b6ce5e9e0fa56e733654e0d5d5b7c"
+      },
+      "VFB-S01-A2-P01": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P01.js",
+        "words": 432,
+        "sha256": "e1bb2eabb4aec4b41c6004ba7899f1fa7daf9b84c3267c41aee06f90f18a9650"
+      },
+      "VFB-S01-A2-P02": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P02.js",
+        "words": 271,
+        "sha256": "23fabb3197b796836b9eec8a53dc5a29a3b8a6d2874a14e0de8ca6a93e7a5301"
+      },
+      "VFB-S01-A2-P03": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P03.js",
+        "words": 613,
+        "sha256": "e155c7d66abd112848ff64f2a350de0535a99547acac5a9c60e429d2e67a464e"
+      },
+      "VFB-S01-A2-P04": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P04.js",
+        "words": 867,
+        "sha256": "5cdb12d15d239ff6c26fd5f4c2e0c9c4d75945b48cb1d93228b350e3567b938c"
+      },
+      "VFB-S01-A2-P05": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P05.js",
+        "words": 1110,
+        "sha256": "1a586493072db083b89cc5911788f3da13443b225fff4a53500f9ea7afd52a9d"
+      },
+      "VFB-S01-A2-P06": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P06.js",
+        "words": 611,
+        "sha256": "0edf285be049d54debdc11a36421361fb561493f1cd44969927bff20ee00e411"
+      },
+      "VFB-S01-A2-P07": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P07.js",
+        "words": 647,
+        "sha256": "120a4a9c45ed731806a032c7a399365d1e51b3ffe6775693aba9e0110c20281b"
+      },
+      "VFB-S01-A2-P08": {
+        "path": "data/lore/ss1/arc02/VFB-S01-A2-P08.js",
+        "words": 705,
+        "sha256": "65be46a4dd3f93e0ce0e04b5e7fe916050bb2451191ab96bfa9d9d0431666bf8"
+      },
+      "VFB-S01-A3-P01": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P01.js",
+        "words": 938,
+        "sha256": "a1e81ff7c81f54f0893beba8cd53c89f7a55afb513e0885864c90b6dc6089faf"
+      },
+      "VFB-S01-A3-P02": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P02.js",
+        "words": 761,
+        "sha256": "817ca1a8440dedc329f42db654d0917627882dc9b2e6dfb9b44cd2c30b885dd3"
+      },
+      "VFB-S01-A3-P03": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P03.js",
+        "words": 1054,
+        "sha256": "36decc6b5d2d9d5c8c0aec5d56265c8112b45c534384870e76e653d0be4d1678"
+      },
+      "VFB-S01-A3-P04": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P04.js",
+        "words": 1040,
+        "sha256": "cd42c8b9fe4de57afbda6e3a1e8ced1c944b76cb125d9b360e5ebde8c8121c44"
+      },
+      "VFB-S01-A3-P05": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P05.js",
+        "words": 1025,
+        "sha256": "a61f1097ea9f42033353251fa17f6bd11162155421e88bb670b34afaed8b5217"
+      },
+      "VFB-S01-A3-P06": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P06.js",
+        "words": 805,
+        "sha256": "b4fab731246e3f88c7b7c6bd404ecbd8f41576422343bd8a888eb32d1fbb457d"
+      },
+      "VFB-S01-A3-P07": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P07.js",
+        "words": 1199,
+        "sha256": "f85d5358dd32667521875626eb8c6cc9a8c644467037acf6b954301a11640b88"
+      },
+      "VFB-S01-A3-P08": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P08.js",
+        "words": 1166,
+        "sha256": "5acf6355d2fde3c82b53e9eb7afac02f2c6937fef19cec83453d5460553081ff"
+      },
+      "VFB-S01-A3-P09": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P09.js",
+        "words": 675,
+        "sha256": "2eca01d95c778cf2ac82ba78751ca65b4f23a0cd2153b3da83fca6f6e900bf5c"
+      },
+      "VFB-S01-A3-P10": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P10.js",
+        "words": 1309,
+        "sha256": "99da49217717585751fe60fb1193cddbd38d8acd3cc5980faa947956d6be7b8d"
+      },
+      "VFB-S01-A3-P11": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P11.js",
+        "words": 726,
+        "sha256": "bf4ee61ee8ef0db8612580712905225769473fb5badd542fd535574b7335f5d3"
+      },
+      "VFB-S01-A3-P12": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P12.js",
+        "words": 1407,
+        "sha256": "24651ac230d6bafcaa2c14402cce379e8a6cd176ec6910188feb1524fba9a30c"
+      },
+      "VFB-S01-A3-P13": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P13.js",
+        "words": 1230,
+        "sha256": "ab3b0361b40542e367682942d8e0c91792ba4fea89e57ca141441fba2e694f59"
+      },
+      "VFB-S01-A3-P14": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P14.js",
+        "words": 1282,
+        "sha256": "c3474bf8f6322c8f0f55c91b6296256a92ae44097e7935f50457d2e5963655e3"
+      },
+      "VFB-S01-A3-P15": {
+        "path": "data/lore/ss1/arc03/VFB-S01-A3-P15.js",
+        "words": 1449,
+        "sha256": "e2354d50db2f7b508e9139341e929e78636f2ef6d66327907c1afaf9ca5a937b"
+      }
+    },
+    "ss2": {
+      "VFB-S02-P01": {
+        "path": "data/lore/ss2/VFB-S02-P01.js",
+        "words": 2364,
+        "sha256": "58d31326a8a2a22702ccad2aa918a062bdb56380a7cf6df96c30cfd1e82e1b84"
+      },
+      "VFB-S02-P02": {
+        "path": "data/lore/ss2/VFB-S02-P02.js",
+        "words": 1330,
+        "sha256": "be261d2472d43a52f5f6f3a222f3ec738dc29ed328d99c507462da45c051e768"
+      },
+      "VFB-S02-P03": {
+        "path": "data/lore/ss2/VFB-S02-P03.js",
+        "words": 1847,
+        "sha256": "1d766cbe17f9898d9fb63da1cc4894a85d4c5a6e4bf49741c27f8125763b4710"
+      },
+      "VFB-S02-P04": {
+        "path": "data/lore/ss2/VFB-S02-P04.js",
+        "words": 1399,
+        "sha256": "c67b8ef99ccef7ad7f1ed84868de4b8c86027fcffa90bc2189cc1e9cf95878b6"
+      },
+      "VFB-S02-P05": {
+        "path": "data/lore/ss2/VFB-S02-P05.js",
+        "words": 1049,
+        "sha256": "9a392eb64e331cd7d2d29fda3899f85d458da1d136803907618539494bf97cf2"
+      },
+      "VFB-S02-P06": {
+        "path": "data/lore/ss2/VFB-S02-P06.js",
+        "words": 1176,
+        "sha256": "a6a5466f6fb50a7895a502d211fabb9fbc5e8e96d7135ac8b52a50d0d0707c5a"
+      },
+      "VFB-S02-P07": {
+        "path": "data/lore/ss2/VFB-S02-P07.js",
+        "words": 1426,
+        "sha256": "d9dc1d33e93986368464ddff5e6afa406524432d10a2995cb1a18ef01f24ade2"
+      },
+      "VFB-S02-P08": {
+        "path": "data/lore/ss2/VFB-S02-P08.js",
+        "words": 1484,
+        "sha256": "3c57cb79a63fa4bc6e8a81b94ffee8cd09785c3aa2494478e5caa0d82299fe48"
+      },
+      "VFB-S02-P09": {
+        "path": "data/lore/ss2/VFB-S02-P09.js",
+        "words": 1437,
+        "sha256": "2162d9de8f98db7290d9ed6903055d8ba1d112ca1419b24d418fabd4c3f0942b"
+      },
+      "VFB-S02-P10": {
+        "path": "data/lore/ss2/VFB-S02-P10.js",
+        "words": 1225,
+        "sha256": "1bb437fc5eed22b5067f0b59eb3ba9783a7e7f1dc0a32c0322386e31b16053bc"
+      },
+      "VFB-S02-P11": {
+        "path": "data/lore/ss2/VFB-S02-P11.js",
+        "words": 1693,
+        "sha256": "8e6f64545ac93922edcc1ae589cbf89e007fb2f6c7ded4a1507c07fd58f4e92c"
+      },
+      "VFB-S02-P12": {
+        "path": "data/lore/ss2/VFB-S02-P12.js",
+        "words": 1755,
+        "sha256": "36240305a27efecb910b08adde223737c527396c3a2f795b64688469230ae20f"
+      },
+      "VFB-S02-P13": {
+        "path": "data/lore/ss2/VFB-S02-P13.js",
+        "words": 1125,
+        "sha256": "3fcb99505145b444c99cd858f9305721273335aa6fecfa0b89613921a9137bc8"
+      },
+      "VFB-S02-P14": {
+        "path": "data/lore/ss2/VFB-S02-P14.js",
+        "words": 1543,
+        "sha256": "998c93856809bce8e88f6eee11a0b34f781ded5ff1d8b9a0db0549c14f26242c"
+      },
+      "VFB-S02-P15": {
+        "path": "data/lore/ss2/VFB-S02-P15.js",
+        "words": 1400,
+        "sha256": "34c43657ba19ad8d675798b367fe5a31b32339373982e8421d8e9a5622782bff"
+      },
+      "VFB-S02-P16": {
+        "path": "data/lore/ss2/VFB-S02-P16.js",
+        "words": 1898,
+        "sha256": "3ec259a88cbf1658ab2106580a78dbf8169871e0310e22456900a38d55aa8a89"
+      },
+      "VFB-S02-P17": {
+        "path": "data/lore/ss2/VFB-S02-P17.js",
+        "words": 1104,
+        "sha256": "d8fe74b99f79414c71b79f3de68040dc0b25fc3ed5992a8dcb9e2e2d23ae524f"
+      },
+      "VFB-S02-P18": {
+        "path": "data/lore/ss2/VFB-S02-P18.js",
+        "words": 1490,
+        "sha256": "4efff8497cc69a46091008967f8b32e556257c5607bd8ab06c8c9e436e3ba120"
+      },
+      "VFB-S02-P19": {
+        "path": "data/lore/ss2/VFB-S02-P19.js",
+        "words": 1323,
+        "sha256": "1d6ebafbc7accfdbf3f78eb72b86cb28ce84051ff001a9fb1dc0eabb96ccd733"
+      },
+      "VFB-S02-P20": {
+        "path": "data/lore/ss2/VFB-S02-P20.js",
+        "words": 1534,
+        "sha256": "4e8dff64c3e6f4e0fe265736bd1f289724f4e55ea8465694597db474b9d7c6ee"
+      },
+      "VFB-S02-P21": {
+        "path": "data/lore/ss2/VFB-S02-P21.js",
+        "words": 1640,
+        "sha256": "d05998ec712ccc1472d0ba14a93606d9e5473b2838164d95f2f69be652f8ac55"
+      },
+      "VFB-S02-P22": {
+        "path": "data/lore/ss2/VFB-S02-P22.js",
+        "words": 1798,
+        "sha256": "21b473d2ee9fc878f3c3e07769f5af7b34b9777ad192983202ac6c8258775120"
+      },
+      "VFB-S02-P23": {
+        "path": "data/lore/ss2/VFB-S02-P23.js",
+        "words": 1931,
+        "sha256": "d2c29f0a46435b4d54bf94fd1269647748cccea82f9598c7dae5ac29ac054ec8"
+      },
+      "VFB-S02-P24": {
+        "path": "data/lore/ss2/VFB-S02-P24.js",
+        "words": 2070,
+        "sha256": "7622ac2fb889dabcae3411d2d3a6fabf60e9943850779972bb1816ffc01a31d1"
+      },
+      "VFB-S02-P25": {
+        "path": "data/lore/ss2/VFB-S02-P25.js",
+        "words": 2193,
+        "sha256": "8060dcfd59b46c62dc4d4d54574b887cb3ca347d8df2a3a9f179dc8ac47219bd"
+      },
+      "VFB-S02-P26": {
+        "path": "data/lore/ss2/VFB-S02-P26.js",
+        "words": 1392,
+        "sha256": "62c8906c44a3c3f1b830e04921ee80c355b83289154101c76bf988de334cc6f4"
+      },
+      "VFB-S02-P27": {
+        "path": "data/lore/ss2/VFB-S02-P27.js",
+        "words": 975,
+        "sha256": "53dcb49682b4cc50d1dd53f91c5dbf9c7da6344c1a6b33a917c36e5b90db060a"
+      },
+      "VFB-S02-P28": {
+        "path": "data/lore/ss2/VFB-S02-P28.js",
+        "words": 985,
+        "sha256": "c42d1d7eac7d04298a33868e671f3d81e5b6efbc2d53dcf96336f9a6400fb966"
+      },
+      "VFB-S02-P29": {
+        "path": "data/lore/ss2/VFB-S02-P29.js",
+        "words": 1216,
+        "sha256": "a974d200c2a50d3acda880c59090d670ad18cbeb5b80ca27a45453ad43c87820"
+      },
+      "VFB-S02-P30": {
+        "path": "data/lore/ss2/VFB-S02-P30.js",
+        "words": 1982,
+        "sha256": "f6ca312a30cc3341b42899f6a44348944cc458a94911eed10701044cdebec787"
+      },
+      "VFB-S02-P31": {
+        "path": "data/lore/ss2/VFB-S02-P31.js",
+        "words": 1695,
+        "sha256": "4cbe84b7f3026d6b965893a736403c11e8cd81007fc744fd7f9bdf556ecd071d"
+      }
+    },
+    "registry": {
+      "titans": "104d5d91b472f17eb28c25eb41d75745b7b02020498b1453f82362aee83f7b1b"
+    }
+  }
+}
