@@ -1,0 +1,97 @@
+{
+  "Void-Forge Bastion Wiki": {
+    "revid": 262,
+    "timestamp": "2026-12-02T01:53:23Z",
+    "sha256": "cba552211b69"
+  },
+  "Main Page": {
+    "revid": 156,
+    "timestamp": "2026-11-30T01:12:13Z",
+    "sha256": "1f702d6cd647"
+  },
+  "Void-Forge Bastion": {
+    "revid": 263,
+    "timestamp": "2026-12-06T15:04:49Z",
+    "sha256": "c5a428599efd"
+  },
+  "Legio Murus": {
+    "revid": 299,
+    "timestamp": "2026-12-14T10:03:45Z",
+    "sha256": "a50c617f4590"
+  },
+  "Tiberius Murus": {
+    "revid": 174,
+    "timestamp": "2026-11-30T01:57:06Z",
+    "sha256": "2ffc5521e373"
+  },
+  "Deus Mechanicus": {
+    "revid": 182,
+    "timestamp": "2026-11-30T02:28:16Z",
+    "sha256": "15c66c592aed"
+  },
+  "Ultramarines": {
+    "revid": 186,
+    "timestamp": "2026-11-30T02:43:37Z",
+    "sha256": "0a6cc4b1f556"
+  },
+  "Lucian": {
+    "revid": 193,
+    "timestamp": "2026-11-30T03:16:58Z",
+    "sha256": "97140f78d6ab"
+  },
+  "Battle of Void-Vent 04": {
+    "revid": 220,
+    "timestamp": "2026-11-30T04:37:45Z",
+    "sha256": "15f5b2a24cb1"
+  },
+  "Titan Archives": {
+    "revid": 307,
+    "timestamp": "2026-12-17T16:45:31Z",
+    "sha256": "0cbda8279d71"
+  },
+  "Aeterna Murus": {
+    "revid": 240,
+    "timestamp": "2026-12-01T09:42:54Z",
+    "sha256": "a3908289ac30"
+  },
+  "Adeptus Mechanicus": {
+    "revid": 244,
+    "timestamp": "2026-12-01T09:47:01Z",
+    "sha256": "53998d6eeb2a"
+  },
+  "Crimson Vow": {
+    "revid": 258,
+    "timestamp": "2026-12-01T10:11:54Z",
+    "sha256": "98ce9c762dc6"
+  },
+  "Personnel Dossiers": {
+    "revid": 260,
+    "timestamp": "2026-12-02T01:10:53Z",
+    "sha256": "1a59d75e77c3"
+  },
+  "Ryza Warmaster": {
+    "revid": 277,
+    "timestamp": "2026-12-07T09:28:05Z",
+    "sha256": "42dd8a825247"
+  },
+  "Ursus Hyboreas": {
+    "revid": 284,
+    "timestamp": "2026-12-07T09:41:54Z",
+    "sha256": "4355592439dc"
+  },
+  "Magos Artificer": {
+    "revid": 294,
+    "timestamp": "2026-12-11T17:42:09Z",
+    "sha256": "3b8076b3498b"
+  },
+  "???": {
+    "revid": 301,
+    "timestamp": "2026-12-14T10:06:12Z",
+    "sha256": "97e45f42ca4a"
+  },
+  "Cobalt Fang": {
+    "revid": 305,
+    "timestamp": "2026-12-14T11:05:37Z",
+    "sha256": "ad22df9adb2d"
+  }
+}
