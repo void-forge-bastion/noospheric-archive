@@ -218,3 +218,75 @@
 
     console.log("CP010-A: Wiki Codex ready,", data.length, "records");
 })();
+
+
+/* CP010-A.2 TABLE ADAPTER */
+(function () {
+    function adapt() {
+        const root = document.getElementById("bastion-wiki");
+        if (!root) return;
+
+        function updateTables() {
+            root.querySelectorAll("table").forEach(table => {
+                if (table.dataset.vfbAdapted) return;
+
+                const rows = Array.from(table.rows);
+                if (!rows.length) return;
+
+                const head = rows[0];
+                const cells = Array.from(head.cells);
+
+                const validHeader =
+                    cells.length >= 2 &&
+                    cells.every(c =>
+                        c.tagName === "TH" &&
+                        c.colSpan === 1 &&
+                        c.rowSpan === 1
+                    );
+
+                if (validHeader) {
+                    const labels = cells.map(c =>
+                        c.textContent.trim()
+                    );
+
+                    const bodyRows = rows.slice(1);
+
+                    const regular = bodyRows.length > 0 &&
+                        bodyRows.every(row =>
+                            row.cells.length === labels.length &&
+                            Array.from(row.cells).every(c =>
+                                c.tagName === "TD" &&
+                                c.colSpan === 1 &&
+                                c.rowSpan === 1
+                            )
+                        );
+
+                    if (regular) {
+                        head.dataset.vfbHeading = "true";
+
+                        bodyRows.forEach(row => {
+                            Array.from(row.cells).forEach((c,i) => {
+                                c.dataset.vfbLabel = labels[i];
+                            });
+                        });
+                    }
+                }
+
+                table.dataset.vfbAdapted = "true";
+            });
+        }
+
+        updateTables();
+
+        new MutationObserver(updateTables).observe(root, {
+            childList: true,
+            subtree: true
+        });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", adapt);
+    } else {
+        adapt();
+    }
+})();
