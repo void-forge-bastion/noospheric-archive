@@ -1,0 +1,101 @@
+
+#vfb-security-interdiction {
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 16px 0;
+    padding: clamp(12px, 4vw, 24px);
+    overflow: hidden;
+    border: 1px solid #a72c2c;
+    border-left: 4px solid #b83232;
+    background: radial-gradient(
+        ellipse at top,
+        #290b0b,
+        #0c0a0a 75%
+    );
+    color: #dbb6b0;
+    font-family: monospace;
+    overflow-wrap: anywhere;
+}
+
+#vfb-security-interdiction[hidden] {
+    display: none !important;
+}
+
+#vfb-security-interdiction .nc-header {
+    text-align: center;
+    color: #b58c61;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+#vfb-security-interdiction .nc-denied {
+    margin: 14px 0;
+    text-align: center;
+    font-size: clamp(22px, 5vw, 34px);
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #ff514c;
+    text-shadow:
+        2px 0 #752626,
+        -1px 0 #635020,
+        0 0 12px #a32222;
+}
+
+#vfb-security-interdiction .nc-clearance {
+    text-align: center;
+    color: #d4af37;
+    font-size: 11px;
+}
+
+#vfb-security-interdiction .nc-log {
+    margin: 18px 0;
+    padding: 12px 0;
+    border-top: 1px solid #672323;
+    border-bottom: 1px solid #672323;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+#vfb-security-interdiction .nc-redacted {
+    color: #b83232;
+    letter-spacing: 2px;
+}
+
+#vfb-security-interdiction .nc-error {
+    margin: 12px 0;
+    color: #ff514c;
+    font-size: 11px;
+}
+
+#vfb-security-interdiction .nc-reconstruct {
+    display: block;
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #925050;
+    background: #190e0e;
+    color: #e4b2a3;
+    font-family: monospace;
+    white-space: normal;
+    cursor: pointer;
+}
+
+#vfb-security-interdiction .nc-caption {
+    margin-top: 12px;
+    color: #9b8880;
+    font-size: 10px;
+}
+
+#vfb-security-interdiction[data-reconstructed="true"]
+.nc-denied {
+    text-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #vfb-security-interdiction * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
